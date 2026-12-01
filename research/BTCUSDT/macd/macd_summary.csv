@@ -1,0 +1,4 @@
+timeframe,bars,long_signals,short_signals,event_timeframe,event_long_n,event_short_n,event_long_mean_pct,event_short_mean_pct,event_long_hit_pct,event_short_hit_pct,event_long_short_hit_pct,event_spread_pct,event_fee_round_trip_pct,strategy_trades,strategy_net_pnl_pct,strategy_expectancy_pct,strategy_win_rate_pct,strategy_profit_factor,strategy_max_drawdown_pct,strategy_avg_hold_bars
+5m,235296,9475,9474,5m,9474,9474,-0.001,-0.0,49.1,49.5,49.3,-0.001,0.32,10449,-3388.87,-0.324,16.0,0.14,3388.87,12.0
+15m,78432,3089,3090,15m,3089,3089,0.014,0.013,51.2,48.1,49.7,0.001,0.32,3458,-1064.72,-0.308,26.5,0.34,1064.95,12.0
+1h,19608,759,760,1h,759,759,0.017,0.035,50.3,46.9,48.6,-0.019,0.32,854,-249.95,-0.293,38.8,0.61,257.97,12.0

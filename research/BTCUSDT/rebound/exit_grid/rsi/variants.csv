@@ -1,0 +1,6 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+S_24h,60,60,2.5,momentum,1.0,1.0,1,0.03,0.0075,short,86400
+S_12h,60,60,2.5,momentum,1.0,1.0,1,0.03,0.0075,short,43200
+S_12h_tp4,60,60,2.5,momentum,1.0,1.0,1,0.04,0.0075,short,43200
+L_48h,60,360,2.5,reversal,0.0,1.0,0,0.03,0.0075,long,172800
+L_72h,300,180,3.0,momentum,1.0,1.0,0,0.02,0.00375,long,259200

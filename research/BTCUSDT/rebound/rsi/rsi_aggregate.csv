@@ -1,0 +1,61 @@
+variant,filter,scope,trades,net,expectancy,win_rate,pf,dd,max_losses,avg_hold_h,positive_windows
+R1_long_top,none,selection,14,3.77,0.269,35.7,1.39,3.21,3,19.5,
+R1_long_top,none,other_rebound,80,-31.48,-0.394,20.0,0.52,41.9,15,13.6,1.0
+R1_long_top,none,all_rebound,94,-27.71,-0.295,22.3,0.63,40.43,15,14.5,
+R1_long_top,rsi<50 15m,selection,14,3.77,0.269,35.7,1.39,3.21,3,19.5,
+R1_long_top,rsi<50 15m,other_rebound,75,-26.67,-0.356,21.3,0.56,37.22,13,14.0,1.0
+R1_long_top,rsi<50 15m,all_rebound,89,-22.9,-0.257,23.6,0.67,37.22,13,14.9,
+R1_long_top,rsi<50 5m,selection,12,2.73,0.228,33.3,1.32,4.67,3,16.1,
+R1_long_top,rsi<50 5m,other_rebound,74,-25.63,-0.346,21.6,0.57,36.15,12,14.1,1.0
+R1_long_top,rsi<50 5m,all_rebound,86,-22.89,-0.266,23.3,0.66,35.08,12,14.4,
+R1_long_top,rsi>50 15m,selection,5,-1.33,-0.266,40.0,0.59,2.14,2,23.6,
+R1_long_top,rsi>50 15m,other_rebound,33,-20.51,-0.622,12.1,0.3,23.05,20,14.0,1.0
+R1_long_top,rsi>50 15m,all_rebound,38,-21.84,-0.575,15.8,0.33,24.38,17,15.3,
+R1_long_top,rsi>50 5m,selection,11,2.22,0.202,45.5,1.35,3.21,3,22.9,
+R1_long_top,rsi>50 5m,other_rebound,59,-30.54,-0.518,18.6,0.39,34.7,12,15.8,1.0
+R1_long_top,rsi>50 5m,all_rebound,70,-28.33,-0.405,22.9,0.5,32.48,12,16.9,
+R2_long_strict,none,selection,26,1.38,0.053,19.2,1.1,7.65,11,13.4,
+R2_long_strict,none,other_rebound,184,-48.93,-0.266,12.5,0.56,52.96,16,7.6,1.0
+R2_long_strict,none,all_rebound,210,-47.55,-0.226,13.3,0.62,51.58,16,8.3,
+R2_long_strict,rsi<50 15m,selection,23,-0.54,-0.023,17.4,0.96,6.26,9,12.4,
+R2_long_strict,rsi<50 15m,other_rebound,154,-50.26,-0.326,11.0,0.47,50.35,15,7.3,1.0
+R2_long_strict,rsi<50 15m,all_rebound,177,-50.8,-0.287,11.9,0.53,50.89,15,7.9,
+R2_long_strict,rsi<50 5m,selection,23,2.31,0.1,21.7,1.18,6.95,10,14.1,
+R2_long_strict,rsi<50 5m,other_rebound,142,-45.47,-0.32,11.3,0.48,46.7,16,7.7,1.0
+R2_long_strict,rsi<50 5m,all_rebound,165,-43.15,-0.262,12.7,0.57,45.21,16,8.6,
+R2_long_strict,rsi>50 15m,selection,19,-7.26,-0.382,10.5,0.35,7.26,7,10.1,
+R2_long_strict,rsi>50 15m,other_rebound,121,-23.88,-0.197,14.0,0.66,31.14,39,8.2,3.0
+R2_long_strict,rsi>50 15m,all_rebound,140,-31.14,-0.222,13.6,0.62,38.4,30,8.5,
+R2_long_strict,rsi>50 5m,selection,24,-4.2,-0.175,12.5,0.7,5.05,7,10.7,
+R2_long_strict,rsi>50 5m,other_rebound,145,-33.43,-0.231,14.5,0.61,37.22,24,8.6,1.0
+R2_long_strict,rsi>50 5m,all_rebound,169,-37.63,-0.223,14.2,0.62,41.42,24,8.9,
+R3_long_best_oos,none,selection,16,1.5,0.094,31.2,1.14,3.74,3,13.2,
+R3_long_best_oos,none,other_rebound,58,-10.21,-0.176,27.6,0.77,16.87,7,12.4,1.0
+R3_long_best_oos,none,all_rebound,74,-8.71,-0.118,28.4,0.84,16.33,7,12.6,
+R3_long_best_oos,rsi<50 15m,selection,10,3.21,0.321,40.0,1.5,2.14,2,16.6,
+R3_long_best_oos,rsi<50 15m,other_rebound,39,-22.51,-0.577,15.4,0.33,23.05,12,11.7,1.0
+R3_long_best_oos,rsi<50 15m,all_rebound,49,-19.3,-0.394,20.4,0.52,20.38,12,12.7,
+R3_long_best_oos,rsi<50 5m,selection,8,2.69,0.336,37.5,1.5,2.14,2,13.4,
+R3_long_best_oos,rsi<50 5m,other_rebound,42,-24.22,-0.577,16.7,0.34,24.76,13,11.9,2.0
+R3_long_best_oos,rsi<50 5m,all_rebound,50,-21.53,-0.431,20.0,0.49,22.23,13,12.2,
+R3_long_best_oos,rsi>50 15m,selection,13,-2.47,-0.19,23.1,0.75,3.32,4,10.1,
+R3_long_best_oos,rsi>50 15m,other_rebound,44,-5.42,-0.123,27.3,0.83,12.89,10,12.4,3.0
+R3_long_best_oos,rsi>50 15m,all_rebound,57,-7.89,-0.138,26.3,0.81,15.37,8,11.9,
+R3_long_best_oos,rsi>50 5m,selection,16,1.5,0.094,31.2,1.14,3.74,3,12.7,
+R3_long_best_oos,rsi>50 5m,other_rebound,55,-9.49,-0.173,25.5,0.77,16.15,9,11.7,2.0
+R3_long_best_oos,rsi>50 5m,all_rebound,71,-8.0,-0.113,26.8,0.85,16.68,9,12.0,
+R4_short_best_oos,none,selection,15,-0.09,-0.006,33.3,0.99,3.88,4,12.8,
+R4_short_best_oos,none,other_rebound,79,-25.09,-0.318,25.3,0.54,27.19,11,6.4,1.0
+R4_short_best_oos,none,all_rebound,94,-25.18,-0.268,26.6,0.6,27.28,11,7.4,
+R4_short_best_oos,rsi<50 15m,selection,12,-2.5,-0.209,25.0,0.67,4.61,4,13.8,
+R4_short_best_oos,rsi<50 15m,other_rebound,66,-24.67,-0.374,22.7,0.48,26.35,13,6.6,1.0
+R4_short_best_oos,rsi<50 15m,all_rebound,78,-27.17,-0.348,23.1,0.51,28.85,12,7.7,
+R4_short_best_oos,rsi<50 5m,selection,12,-2.5,-0.209,25.0,0.67,4.61,4,13.7,
+R4_short_best_oos,rsi<50 5m,other_rebound,61,-29.08,-0.477,19.7,0.36,31.18,12,6.8,0.0
+R4_short_best_oos,rsi<50 5m,all_rebound,73,-31.58,-0.433,20.5,0.41,33.68,12,7.9,
+R4_short_best_oos,rsi>50 15m,selection,5,1.08,0.215,40.0,1.47,1.34,2,14.4,
+R4_short_best_oos,rsi>50 15m,other_rebound,24,-2.94,-0.122,33.3,0.81,3.99,4,5.5,1.0
+R4_short_best_oos,rsi>50 15m,all_rebound,29,-1.86,-0.064,34.5,0.89,3.99,4,7.0,
+R4_short_best_oos,rsi>50 5m,selection,8,-1.76,-0.22,25.0,0.66,3.44,3,18.6,
+R4_short_best_oos,rsi>50 5m,other_rebound,39,-3.99,-0.102,33.3,0.84,6.09,5,6.8,2.0
+R4_short_best_oos,rsi>50 5m,all_rebound,47,-5.75,-0.122,31.9,0.81,7.11,5,8.9,

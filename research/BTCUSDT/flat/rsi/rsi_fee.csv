@@ -1,0 +1,81 @@
+variant,filter,fee_bps,trades,net
+F1_long,none,0.0,46,37.71
+F1_long,none,2.0,46,35.87
+F1_long,none,5.5,46,32.65
+F1_long,none,16.0,46,22.99
+F1_long,rsi<50 15m,0.0,43,30.62
+F1_long,rsi<50 15m,2.0,43,28.9
+F1_long,rsi<50 15m,5.5,43,25.89
+F1_long,rsi<50 15m,16.0,43,16.86
+F1_long,rsi<50 5m,0.0,43,35.21
+F1_long,rsi<50 5m,2.0,43,33.49
+F1_long,rsi<50 5m,5.5,43,30.48
+F1_long,rsi<50 5m,16.0,43,21.45
+F1_long,rsi>50 15m,0.0,28,20.97
+F1_long,rsi>50 15m,2.0,28,19.85
+F1_long,rsi>50 15m,5.5,28,17.89
+F1_long,rsi>50 15m,16.0,28,12.01
+F1_long,rsi>50 5m,0.0,30,17.58
+F1_long,rsi>50 5m,2.0,30,16.38
+F1_long,rsi>50 5m,5.5,30,14.28
+F1_long,rsi>50 5m,16.0,30,7.98
+F1b_long,none,0.0,46,32.19
+F1b_long,none,2.0,46,30.35
+F1b_long,none,5.5,46,27.13
+F1b_long,none,16.0,46,17.47
+F1b_long,rsi<50 15m,0.0,43,26.67
+F1b_long,rsi<50 15m,2.0,43,24.95
+F1b_long,rsi<50 15m,5.5,43,21.94
+F1b_long,rsi<50 15m,16.0,43,12.91
+F1b_long,rsi<50 5m,0.0,43,31.42
+F1b_long,rsi<50 5m,2.0,43,29.7
+F1b_long,rsi<50 5m,5.5,43,26.69
+F1b_long,rsi<50 5m,16.0,43,17.66
+F1b_long,rsi>50 15m,0.0,28,17.01
+F1b_long,rsi>50 15m,2.0,28,15.89
+F1b_long,rsi>50 15m,5.5,28,13.93
+F1b_long,rsi>50 15m,16.0,28,8.05
+F1b_long,rsi>50 5m,0.0,31,14.94
+F1b_long,rsi>50 5m,2.0,31,13.7
+F1b_long,rsi>50 5m,5.5,31,11.53
+F1b_long,rsi>50 5m,16.0,31,5.02
+F2_short,none,0.0,93,47.24
+F2_short,none,2.0,93,43.52
+F2_short,none,5.5,93,37.01
+F2_short,none,16.0,93,17.48
+F2_short,rsi<50 15m,0.0,79,34.93
+F2_short,rsi<50 15m,2.0,79,31.77
+F2_short,rsi<50 15m,5.5,79,26.24
+F2_short,rsi<50 15m,16.0,79,9.65
+F2_short,rsi<50 5m,0.0,81,30.19
+F2_short,rsi<50 5m,2.0,81,26.95
+F2_short,rsi<50 5m,5.5,81,21.28
+F2_short,rsi<50 5m,16.0,81,4.27
+F2_short,rsi>50 15m,0.0,60,22.2
+F2_short,rsi>50 15m,2.0,60,19.8
+F2_short,rsi>50 15m,5.5,60,15.6
+F2_short,rsi>50 15m,16.0,60,3.0
+F2_short,rsi>50 5m,0.0,75,30.83
+F2_short,rsi>50 5m,2.0,75,27.83
+F2_short,rsi>50 5m,5.5,75,22.58
+F2_short,rsi>50 5m,16.0,75,6.83
+F2b_short,none,0.0,88,38.42
+F2b_short,none,2.0,88,34.9
+F2b_short,none,5.5,88,28.74
+F2b_short,none,16.0,88,10.26
+F2b_short,rsi<50 15m,0.0,76,28.72
+F2b_short,rsi<50 15m,2.0,76,25.68
+F2b_short,rsi<50 15m,5.5,76,20.36
+F2b_short,rsi<50 15m,16.0,76,4.4
+F2b_short,rsi<50 5m,0.0,78,28.36
+F2b_short,rsi<50 5m,2.0,78,25.24
+F2b_short,rsi<50 5m,5.5,78,19.78
+F2b_short,rsi<50 5m,16.0,78,3.4
+F2b_short,rsi>50 15m,0.0,57,21.18
+F2b_short,rsi>50 15m,2.0,57,18.9
+F2b_short,rsi>50 15m,5.5,57,14.91
+F2b_short,rsi>50 15m,16.0,57,2.94
+F2b_short,rsi>50 5m,0.0,71,25.94
+F2b_short,rsi>50 5m,2.0,71,23.1
+F2b_short,rsi>50 5m,5.5,71,18.13
+F2b_short,rsi>50 5m,16.0,71,3.22

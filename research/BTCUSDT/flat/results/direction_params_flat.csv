@@ -1,0 +1,5 @@
+combo,positive_windows,windows,trades,net,gross,expectancy,win_rate,pf,dd,max_losses
+F1_long,7,14,46,22.99,37.71,0.5,43.5,1.89,4.28,4
+F1_short,4,14,41,-0.91,12.21,-0.022,36.6,0.97,10.67,8
+F2_long,3,14,105,-13.66,19.94,-0.13,23.8,0.82,17.61,10
+F2_short,7,14,93,17.48,47.24,0.188,31.2,1.31,14.7,10

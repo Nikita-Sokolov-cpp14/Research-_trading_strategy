@@ -1,0 +1,5 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction
+F1_long,300,360,2.0,momentum,0.0,1.0,0,0.05,0.0075,long
+F1b_long,300,360,2.0,momentum,0.0,1.0,0,0.04,0.0075,long
+F2_short,300,180,2.0,momentum,1.0,1.0,1,0.05,0.00625,short
+F2b_short,300,180,2.0,momentum,1.0,1.0,1,0.05,0.0075,short

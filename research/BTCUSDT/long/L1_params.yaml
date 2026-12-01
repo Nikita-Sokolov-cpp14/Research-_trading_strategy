@@ -1,0 +1,76 @@
+# PFD — L1: long-only, вариант №1 по walk-forward (ema_20_100_c3)
+#
+# Окно отбора: 2024-11-01 .. 2024-12-12 (42 дня, +43.87%).
+# Walk-forward: rolling, n_folds=2, train 20 / test 8, fee 16 bps, hold 48 ч.
+# RR = 0.05 / 0.0075 = 6.67.
+#
+# Walk-forward тест (21.11–06.12, 16 дней): 8 сделок, +4.13%, оба фолда в плюсе.
+# Полное окно 42 дня: 24 сделки, -3.01%.
+# 9 других long-окон (142 дня): 58 сделок, -25.64%, PF 0.48, DD 28.93%,
+#   серия 11, плюсовых окон 2/9; при 5.5 bps -13.46%.
+#
+# ВЫВОД: OOS- edge отсутствует. Метка long у ema_20_100_c3 не даёт
+# положительного drift: 8 из 9 других long-окон убыточны по цене (сумма -20.7%).
+# Не использовать как standalone.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 60
+  sigma:
+  - 2.5
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 0.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

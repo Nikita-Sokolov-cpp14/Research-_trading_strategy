@@ -40,4 +40,4 @@ __pycache__/
 data/BNBUSDT/
 
 # Производные файлы исследования
-research/out/
+research/*/out/
