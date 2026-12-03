@@ -1,0 +1,77 @@
+# BTCUSDT, F1-TP5 — экспериментальный вариант F1t3 с TP 5%.
+#
+# 300s / W360 / sigma 2.0 / momentum / p0i1 / confirm 0 / SL 0.75%, hold 48 ч,
+# direction long. Отличие от рабочего F1t3: TP 5% вместо 3%.
+#
+# OOS 14 flat-окон (2025-08-02..09-20 исключено), fee 16 bps:
+#   +22.99% (46 сделок), PF 1.89, DD 4.28%, серия 4, 7/14;
+#   2024 -2.14 | 2025 +22.54 | 2026 +2.58.
+#   База TP3: +16.13%, PF 1.59, DD 4.28, 2024 -2.14 | 2025 +13.89 | 2026 +4.39.
+#   Без топ-3: +8.95% против +8.09% у базы; P(delta<=0) по окнам 14%.
+#   Окно отбора (2025-08-02..09-20): -1.89 против -3.73 у базы.
+#
+# !!! НЕ walk-forward: TP 5% получен post-hoc сканом TP по тем же OOS-окнам.
+# WF с расширенной сеткой до 15% по-прежнему выбирает TP 3-4% (test -7.13).
+# См. research/BTCUSDT/tp_study/README.md. Нужна проверка на новых flat-окнах.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 360
+  sigma:
+  - 2.0
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

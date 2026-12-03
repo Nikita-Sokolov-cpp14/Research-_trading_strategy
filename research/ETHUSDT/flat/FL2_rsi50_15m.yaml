@@ -1,0 +1,80 @@
+# ETHUSDT, FL2 + RSI>50 15m — flat, long momentum.
+# 300s / W180 / sigma 2.0 / momentum / pz1 intz0 / confirm 1 / TP 5% / SL 0.5%,
+# вход только при RSI(14) 15m > 50.
+# OOS 9 других flat-окон (окно отбора 2025-09-01..11-05 исключено), fee 16 bps:
+#   +15.52 (46), PF 1.54, DD 6.56%, серия 8, 5/9; 2024 +1.40 | 2025 +3.79 | 2026 +10.32.
+#   Без топ-3 +1.48; bootstrap P(loss) 14.4%. RSI>50 15m добавил +4.1 к базе (FL2 без RSI +11.42).
+# !!! optimize() не читает entry_filter; прогон с фильтром — validate_rsi_generic.py.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 180
+  sigma:
+  - 2.0
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 0.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 30
+  test_days: 10
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 15m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: '>'
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block

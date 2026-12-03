@@ -14,8 +14,12 @@ PYTHONPATH=.:research/BTCUSDT python3 research/BTCUSDT/<...>.py
 
 ## Структура
 
+Рабочие конфигурации с метриками и путями — в
+[`WORKING_CONFIGS.md`](WORKING_CONFIGS.md).
+
 | Путь | Что |
 |---|---|
+| `WORKING_CONFIGS.md` | индекс рабочих конфигураций (режим — название — путь) |
 | `C1_params.yaml` | канонический C1 (short-only, EMA180 + vol_ratio) |
 | `S1_rsi15_params.yaml` | канонический S1 + RSI<50 15m |
 | `rsi/` | базовое исследование RSI(14), спецификация фильтра для C++ |

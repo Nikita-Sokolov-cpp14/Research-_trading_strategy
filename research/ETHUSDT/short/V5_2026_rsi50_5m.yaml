@@ -1,0 +1,85 @@
+# ETHUSDT, V5_2026 + RSI<50 5m — short, 2026-фокус.
+#
+# 60s / W180 / sigma 3.0 / reversal / pz0 intz1 / confirm 1 / TP 5% / SL 0.5%,
+# вход только при RSI(14) 5m < 50, hold 48 ч.
+#
+# OOS: 10 других short-окон (2026-05-18..06-15 исключено), fee 16 bps:
+#   2025 +2.32 | 2026 +17.61 | всего +19.93, PF 1.49, DD 15.58%, серия 19, 6/10.
+#   Топ-3 = 14.04, без топ-3 +5.89, без топ-5 -3.47; bootstrap P(loss) 13.8%.
+#
+# Это лучший найденный 2026-вариант: плюс в обоих годах, 2026-прибыль
+# не держится на 2-3 сделках.
+# !!! optimize() не читает entry_filter; прогон с фильтром — validate_rsi_generic.py.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 5m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: <
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block

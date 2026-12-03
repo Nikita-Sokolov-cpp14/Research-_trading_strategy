@@ -1,0 +1,2 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+V5_2026,60,180,3.0,reversal,0.0,1.0,1,0.05,0.005,short,172800

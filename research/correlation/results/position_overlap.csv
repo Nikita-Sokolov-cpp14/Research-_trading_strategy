@@ -1,0 +1,4 @@
+pair,minutes,share_a,share_b,share_both,p_b_given_a,p_a_given_b,phi
+btc_all vs eth,1170659,32.08,13.13,5.05,15.75,38.5,0.0535
+btc_s1 vs eth,1170659,23.34,13.13,4.0,17.13,30.46,0.0655
+btc_f1 vs eth,1170659,9.92,13.13,1.1,11.1,8.38,-0.0199

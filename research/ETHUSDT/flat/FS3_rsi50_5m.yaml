@@ -1,0 +1,80 @@
+# ETHUSDT, FS3 + RSI<50 5m — flat, short reversal.
+# 300s / W60 / sigma 3.0 / reversal / pz0 intz1 / confirm 1 / TP 3% / SL 0.5%,
+# вход только при RSI(14) 5m < 50.
+# OOS 8 других flat-окон (где были сделки), fee 16 bps:
+#   +5.85 (26), PF 1.40, DD 4.10%, серия 5, 5/8; 2024 +1.85 | 2025 +6.02 | 2026 -2.02.
+#   RSI<50 5m улучшает базу (+2.57) и сокращает DD вдвое.
+# !!! optimize() не читает entry_filter; прогон с фильтром — validate_rsi_generic.py.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 60
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.03
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 30
+  test_days: 10
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 5m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: <
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block

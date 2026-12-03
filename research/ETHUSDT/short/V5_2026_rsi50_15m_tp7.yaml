@@ -1,0 +1,95 @@
+# ETHUSDT, V5_2026_rsi50_15m + TP 7% — short, ЭКСПЕРИМЕНТАЛЬНЫЙ.
+#
+# 60s / W180 / sigma 3.0 / reversal / pz0 intz1 / confirm 1 / SL 0.5% / hold 48 ч,
+# вход при RSI(14) 15m < 50. Отличие от базовой V5: TP 7% вместо 5%.
+#
+# OOS 10 чужих short-окон (окно отбора 2026-05-18..06-15 исключено), fee 16 bps:
+#   +27.84% (58 сделок), PF 1.73, DD 9.84%, серия 12, 6/10;
+#   2025 +6.74 | 2026 +21.10 (у базы TP5: +2.10 | +16.12).
+#   Худшее окно -2.34% (у базы -4.34%), без топ-3 +7.80 (у базы +4.18),
+#   bootstrap по окнам P(delta<=0) 14.8%; лучше базы в 5 окнах, хуже в 2,
+#   в 3 без изменений.
+#   Окно отбора: +8.44 (8 сделок) против +4.44 у базы.
+#
+# TP 6% и 7% не ухудшают ни одну метрику стабильности; 7% лучше по всем:
+# DD падает 11.72 -> 9.84, серия та же (12), плюсовых окон столько же (6/10),
+# худшее окно лучше, оба года лучше.
+# TP 8% даёт чуть больше net (+28.97), но DD 12.21 и худшее окно -4.83.
+# TP 9-15% ухудшают стабильность: DD 14.89, серия 16, 5/10 окон, 2025 в нуле
+# или минусе. Подробности — research/ETHUSDT/short/exit_study/README.md.
+#
+# Оговорки: окно отбора 8 сделок; TP — подбираемый параметр, найдено на тех же
+# 10 OOS-окнах. Нужна проверка на новых short-окнах.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.07
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 15m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: <
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

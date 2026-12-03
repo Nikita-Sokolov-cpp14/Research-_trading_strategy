@@ -1,0 +1,67 @@
+# ETHUSDT, L3 — long.
+# 300s / W60 / sigma 2.0 / reversal / pz1 intz0 / confirm 1 / TP 5% / SL 0.625%.
+# OOS: +3.64 (34), PF 1.15, DD 9.49%, серия 9, 3/5;
+#   2024 +3.69 | 2025 -0.09 | 2026 +0.04.
+#   Самый ровный по годам, но без топ-3 -10.40.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 60
+  sigma:
+  - 2.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 0.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.00625
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

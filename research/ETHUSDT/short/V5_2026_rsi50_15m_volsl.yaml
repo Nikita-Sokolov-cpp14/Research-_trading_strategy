@@ -1,0 +1,104 @@
+# ETHUSDT, V5_2026_rsi50_15m + волатильностный SL — short, ЭКСПЕРИМЕНТАЛЬНЫЙ.
+#
+# 60s / W180 / sigma 3.0 / reversal / pz0 intz1 / confirm 1 / TP 5% / hold 48 ч,
+# вход при RSI(14) 15m < 50. Вместо фиксированного SL 0.5%:
+#     SL = clip(k * sig_px, 0.25%, 1.0%),  k = 0.8
+# где sig_px = std(rets, ddof=1) * sqrt(W) — компонент PFD
+# (медиана ≈ 0.82% на 60s/W180, т.е. средний SL ≈ 0.80%).
+#
+# RAW OOS (10 чужих short-окон, fee 16 bps):
+#   +31.90% (51 сделка), PF 1.83, DD 13.10%, серия 9, 6/10; 2025 +4.07 | 2026 +27.84.
+#   База с фикс. SL 0.5%: +18.22%, PF 1.48, DD 11.72, 2025 +2.10 | 2026 +16.12.
+#   Окно отбора: +6.42 (7 сделок) против +4.44 у базы.
+#
+# ВАЖНО: при пересчёте на постоянный риск (PnL * 0.5% / SL) преимущество
+# исчезает: +17.44 против +18.22 у базы; фиксированный SL 0.65% даёт +18.89.
+# То есть headline-прирост — это в основном больший риск на сделку, а не эдж.
+# При постоянном риске широкий стоп лишь снижает DD/серию (10.26/9 против
+# 11.72/12). Подробный разбор — research/ETHUSDT/short/exit_study/README.md.
+#
+# !!! optimize() не читает ни entry_filter, ни exit_overlay. Прогон с фильтром
+#     и волатильностным SL — run_exits.py (вариант "sl_vol_0.8").
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 15m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: <
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
+exit_overlay:
+  enabled: true
+  type: volatility_scaled_stop
+  volatility: sig_px
+  k: 0.8
+  stop_min: 0.0025
+  stop_max: 0.01
+  apply_to: entries
+  reference_script: research/ETHUSDT/short/exit_study/run_exits.py
+  note: raw-метрики leverage-зависимы; при постоянном риске эффекта нет

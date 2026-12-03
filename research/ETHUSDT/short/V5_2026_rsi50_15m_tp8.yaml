@@ -1,0 +1,93 @@
+# ETHUSDT, V5_2026_rsi50_15m + TP 8% — short, ЭКСПЕРИМЕНТАЛЬНЫЙ.
+#
+# 60s / W180 / sigma 3.0 / reversal / pz0 intz1 / confirm 1 / SL 0.5% / hold 48 ч,
+# вход при RSI(14) 15m < 50. Отличие от базовой V5: TP 8% вместо 5%.
+#
+# OOS 10 чужих short-окон (окно отбора 2026-05-18..06-15 исключено), fee 16 bps:
+#   +28.97% (58 сделок), PF 1.76, DD 12.21%, серия 12, 6/10;
+#   2025 +6.25 | 2026 +22.72 (у базы TP5: +2.10 | +16.12).
+#   Без топ-3 +5.93 (база +4.18), без лучшего окна +13.31 (база +10.50),
+#   bootstrap по окнам P(delta<=0) 15.6%.
+#   Окно отбора: +10.44 (8 сделок) против +4.44 у базы.
+#
+# Почему: TP 5% режет правый хвост. При TP 7-8% TP-сделок меньше (7-9 против 12),
+# но средний TP растёт с 4.68% до 6.68-7.68%, и net почти удваивается при том же SL.
+# Плато 6-8% (TP6 +22.2, TP7 +27.8, TP8 +29.0), дальше TP9-12 хуже.
+# Вариант TP 7% даёт +27.84 при меньшем DD 9.84% — см. exit_study/README.md.
+#
+# Оговорки: окно отбора 8 сделок; TP — ещё один подбираемый параметр, нужна
+# проверка на новых окнах. Адаптивный TP под ATR/EWMA при равном риске хуже
+# фиксированного 8%.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.08
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+entry_filter:
+  enabled: true
+  indicator: rsi
+  timeframe: 15m
+  period: 14
+  smoothing: wilder_ewm_adjust_false
+  threshold: 50.0
+  comparison: <
+  apply_to: entries
+  bar_alignment: last_completed_bar_at_signal_ts
+  on_not_ready: block
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

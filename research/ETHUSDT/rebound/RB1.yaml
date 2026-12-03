@@ -1,0 +1,68 @@
+# ETHUSDT, RB1 — rebound, short reversal. ЭКСПЕРИМЕНТАЛЬНЫЙ, НЕ РЕКОМЕНДУЕТСЯ.
+# 60s / W180 / sigma 3.0 / reversal / pz0 intz1 / confirm 0 / TP 4% / SL 0.75%.
+# OOS 9 других rebound-окон (окно отбора 2026-07-05..08-12 исключено), fee 16 bps:
+#   +0.56 (48), PF 1.01, DD 17.72%, серия 11, 4/9; 2025 +4.49 | 2026 -3.93.
+#   Без топ-3 -10.48; bootstrap P(loss) 48.5%. Это шум: gross @0 +15.92,
+#   но 32 bps комиссий съедают весь плюс.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.04
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

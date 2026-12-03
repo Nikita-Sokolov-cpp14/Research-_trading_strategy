@@ -1,0 +1,4 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+RB1,60,180,3.0,reversal,0.0,1.0,0,0.04,0.0075,short,172800
+RB2,60,180,3.0,reversal,0.0,1.0,0,0.03,0.0075,short,172800
+RB3,300,60,2.0,reversal,0.0,1.0,1,0.03,0.0075,long,172800

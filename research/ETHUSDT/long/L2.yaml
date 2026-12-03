@@ -1,0 +1,67 @@
+# ETHUSDT, L2 — long, лучший OOS.
+# 60s / W180 / sigma 2.0 / reversal / pz1 intz0 / confirm 1 / TP 5% / SL 0.75%.
+# OOS: +6.31 (52), PF 1.15, DD 18.86%, серия 13, 2/5;
+#   2024 -1.34 | 2025 -0.96 | 2026 +8.61.
+#   Почти вся прибыль — окно 2026-08-23..09-12 (+14.21), без топ-3 -7.73.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 2.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 0.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.05
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

@@ -1,0 +1,67 @@
+# ETHUSDT, FS2 — flat, short momentum, без RSI.
+# 300s / W180 / sigma 2.0 / momentum / pz1 intz0 / confirm 1 / TP 4% / SL 0.75%.
+# OOS 8 других flat-окон (где были сделки), fee 16 bps:
+#   +11.07 (30), PF 1.54, DD 7.62%, серия 7, 4/8; 2024 -0.90 | 2025 +9.24 | 2026 +2.73.
+#   Без топ-3 +0.03; bootstrap P(loss) 17.0%. Самый чистый short-профиль.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 180
+  sigma:
+  - 2.0
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 0.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.04
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 3
+  walk_forward_mode: rolling
+  train_days: 30
+  test_days: 10
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
