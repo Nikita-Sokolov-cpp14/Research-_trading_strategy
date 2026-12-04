@@ -1,0 +1,7 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+V1_flat_s,300,180,2.5,momentum,0.0,1.0,0,0.04,0.0075,short,172800
+V2_flat_s,300,180,2.5,momentum,0.0,1.0,0,0.05,0.0075,short,172800
+V3_flat_s,300,180,2.5,momentum,0.0,1.0,0,0.04,0.00625,short,172800
+V4_flat_s,300,360,3.0,momentum,0.0,1.0,1,0.04,0.00375,short,172800
+V5_flat_s,300,180,2.5,momentum,0.0,1.0,0,0.05,0.00625,short,172800
+V6_flat_s,300,360,3.0,momentum,0.0,1.0,1,0.05,0.00375,short,172800

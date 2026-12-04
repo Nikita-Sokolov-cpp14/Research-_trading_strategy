@@ -49,6 +49,12 @@ print(optimize('cfg.yaml', '/tmp/slice.csv', '/tmp/pfd_out'))"
   (~1 GB saved on multi-year files).
 - Working dataset: `data/BTCUSDT_short_new/aggregate_1s.csv` (~3.28M 1s rows,
   2026-10-04..2026-11-24, 219 MB). All `**/aggregate_1s.csv` are gitignored.
+- Long 1s histories live **outside the repo** at
+  `/media/sokolovna/D/crypto_data/research_trading_strategy/data/<SYMBOL>/aggregate_1s.csv`
+  (already there: BTCUSDT, ETHUSDT, MNTUSDT). For a new pair, create a symlink
+  `data/<SYMBOL>` -> that external directory, run the downloader (it writes
+  `data/<SYMBOL>/aggregate_1s.csv`), then delete the symlink and point the
+  scripts at the absolute external path.
 - `data/download_aggregate_1s.py SYMBOL DD.MM.YYYY DD.MM.YYYY` writes
   `data/<SYMBOL>/aggregate_1s.csv`; use `--append` to extend. Requires network:
   it validates the symbol through the Bybit v5 API and downloads daily

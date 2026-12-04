@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-SOURCE = Path("data/BTCUSDT_2_year/aggregate_1s.csv")
+SOURCE = Path("/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv")
 CACHE = Path("research/BTCUSDT/out/indicators/BTCUSDT_5m.csv")
 STEP_MS = 5 * 60 * 1000
 CHUNK = 5_000_000

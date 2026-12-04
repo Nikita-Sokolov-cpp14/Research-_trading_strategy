@@ -1,0 +1,3 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,rsi_timeframe,rsi_comparison
+L1,300,360,2.5,momentum,1.0,0.0,1,0.04,0.00625,long,5m,>
+L2,300,360,2.5,momentum,1.0,0.0,1,0.04,0.00625,long,,

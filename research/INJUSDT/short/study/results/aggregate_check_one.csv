@@ -1,0 +1,4 @@
+config,scope,rr,trades,net,expectancy,win_rate,pf,dd,max_losses,tp,sl,timeout,gap,avg_hold_h,tpm,other_windows,other_pos
+60s_w60_s2_mom_p1i0c0_tp5_sl0.75,selection,6.67,77,-1.89,-0.025,18.2,0.97,26.75,25,14,63,0,0,5.2,49.1,15,7
+60s_w60_s2_mom_p1i0c0_tp5_sl0.75,other_short,6.67,313,-14.93,-0.048,18.5,0.94,54.71,17,53,253,7,0,3.7,53.1,15,7
+60s_w60_s2_mom_p1i0c0_tp5_sl0.75,all_short,6.67,390,-16.82,-0.043,18.5,0.95,54.71,25,67,316,7,0,4.0,52.2,15,7

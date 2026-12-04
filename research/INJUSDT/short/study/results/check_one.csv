@@ -1,0 +1,2 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,config,rr
+60,60,2.0,momentum,1.0,0.0,0,0.05,0.0075,short,60s_w60_s2_mom_p1i0c0_tp5_sl0.75,6.666666666666667

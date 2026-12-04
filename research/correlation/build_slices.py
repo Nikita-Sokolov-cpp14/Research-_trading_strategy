@@ -22,7 +22,7 @@ COLS = ["ts", "high", "low", "close", "buy_vol", "sell_vol", "vwap"]
 DAY_MS = 86_400_000
 
 SOURCES = {
-    "btc": ROOT / "data/BTCUSDT_2_year/aggregate_1s.csv",
+    "btc": Path("/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv"),
     "eth": Path("/media/sokolovna/D/crypto_data/research_trading_strategy/data/ETHUSDT/aggregate_1s.csv"),
 }
 

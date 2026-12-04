@@ -3,7 +3,7 @@
 Сюда перенесены все наработки по BTCUSDT. Общие модули:
 
 - `market_data.py` — 5m-кэш из 2-летнего 1s-файла
-  (`data/BTCUSDT_2_year/aggregate_1s.csv`), ресемпл в 15m/1h.
+  (`/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv`), ресемпл в 15m/1h.
 - `indicator_eval.py` — event study и стратегия с фиксированным выходом.
 
 Запуск скриптов из корня репозитория:
@@ -32,7 +32,7 @@ PYTHONPATH=.:research/BTCUSDT python3 research/BTCUSDT/<...>.py
 
 ## Ключевые данные
 
-- `data/BTCUSDT_2_year/aggregate_1s.csv` — 1s-данные, 2024-09-01 .. 2026-11-26.
+- `/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv` — 1s-данные, 2024-09-01 .. 2026-11-26.
 - `out/regime_lsfb/` — разметка режимов `ema_20_100_c3`, периоды, графики.
 - `out/wf_short_regime/` — исследование short-режима, S1, S1_rsi15.
 - Большие 1s-окна для тестов лежат в `/tmp/opencode/` и пересобираются

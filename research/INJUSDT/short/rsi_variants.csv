@@ -1,0 +1,7 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+V1_short,60,60,3.0,reversal,1.0,0.0,1,0.05,0.005,short,172800
+V2_short,60,60,2.5,momentum,1.0,0.0,1,0.05,0.00625,short,172800
+V3_short,60,60,2.5,momentum,1.0,0.0,1,0.05,0.0075,short,172800
+V4_short,60,60,3.0,reversal,1.0,0.0,1,0.04,0.00375,short,172800
+V5_short,60,60,3.0,reversal,1.0,0.0,1,0.05,0.00625,short,172800
+V6_short,60,60,3.0,reversal,1.0,0.0,1,0.04,0.005,short,172800

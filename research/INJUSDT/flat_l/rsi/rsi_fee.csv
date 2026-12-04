@@ -1,0 +1,121 @@
+variant,filter,fee_bps,trades,net
+V1_flat_l,none,0.0,46,18.91
+V1_flat_l,none,2.0,46,17.07
+V1_flat_l,none,5.5,46,13.85
+V1_flat_l,none,16.0,46,4.19
+V1_flat_l,rsi<50 15m,0.0,44,14.53
+V1_flat_l,rsi<50 15m,2.0,44,12.77
+V1_flat_l,rsi<50 15m,5.5,44,9.69
+V1_flat_l,rsi<50 15m,16.0,44,0.45
+V1_flat_l,rsi<50 5m,0.0,48,6.41
+V1_flat_l,rsi<50 5m,2.0,48,4.49
+V1_flat_l,rsi<50 5m,5.5,48,1.13
+V1_flat_l,rsi<50 5m,16.0,48,-8.95
+V1_flat_l,rsi>50 15m,0.0,37,9.13
+V1_flat_l,rsi>50 15m,2.0,37,7.65
+V1_flat_l,rsi>50 15m,5.5,37,5.06
+V1_flat_l,rsi>50 15m,16.0,37,-2.71
+V1_flat_l,rsi>50 5m,0.0,36,15.65
+V1_flat_l,rsi>50 5m,2.0,36,14.21
+V1_flat_l,rsi>50 5m,5.5,36,11.69
+V1_flat_l,rsi>50 5m,16.0,36,4.13
+V2_flat_l,none,0.0,55,16.5
+V2_flat_l,none,2.0,55,14.3
+V2_flat_l,none,5.5,55,10.45
+V2_flat_l,none,16.0,55,-1.1
+V2_flat_l,rsi<50 15m,0.0,50,13.5
+V2_flat_l,rsi<50 15m,2.0,50,11.5
+V2_flat_l,rsi<50 15m,5.5,50,8.0
+V2_flat_l,rsi<50 15m,16.0,50,-2.5
+V2_flat_l,rsi<50 5m,0.0,55,5.5
+V2_flat_l,rsi<50 5m,2.0,55,3.3
+V2_flat_l,rsi<50 5m,5.5,55,-0.55
+V2_flat_l,rsi<50 5m,16.0,55,-12.1
+V2_flat_l,rsi>50 15m,0.0,42,5.0
+V2_flat_l,rsi>50 15m,2.0,42,3.32
+V2_flat_l,rsi>50 15m,5.5,42,0.38
+V2_flat_l,rsi>50 15m,16.0,42,-8.44
+V2_flat_l,rsi>50 5m,0.0,41,11.28
+V2_flat_l,rsi>50 5m,2.0,41,9.64
+V2_flat_l,rsi>50 5m,5.5,41,6.77
+V2_flat_l,rsi>50 5m,16.0,41,-1.84
+V3_flat_l,none,0.0,55,16.5
+V3_flat_l,none,2.0,55,14.3
+V3_flat_l,none,5.5,55,10.45
+V3_flat_l,none,16.0,55,-1.1
+V3_flat_l,rsi<50 15m,0.0,49,14.0
+V3_flat_l,rsi<50 15m,2.0,49,12.04
+V3_flat_l,rsi<50 15m,5.5,49,8.61
+V3_flat_l,rsi<50 15m,16.0,49,-1.68
+V3_flat_l,rsi<50 5m,0.0,54,6.0
+V3_flat_l,rsi<50 5m,2.0,54,3.84
+V3_flat_l,rsi<50 5m,5.5,54,0.06
+V3_flat_l,rsi<50 5m,16.0,54,-11.28
+V3_flat_l,rsi>50 15m,0.0,47,2.5
+V3_flat_l,rsi>50 15m,2.0,47,0.62
+V3_flat_l,rsi>50 15m,5.5,47,-2.67
+V3_flat_l,rsi>50 15m,16.0,47,-12.54
+V3_flat_l,rsi>50 5m,0.0,41,11.28
+V3_flat_l,rsi>50 5m,2.0,41,9.64
+V3_flat_l,rsi>50 5m,5.5,41,6.77
+V3_flat_l,rsi>50 5m,16.0,41,-1.84
+V4_flat_l,none,0.0,76,22.35
+V4_flat_l,none,2.0,76,19.31
+V4_flat_l,none,5.5,76,13.99
+V4_flat_l,none,16.0,76,-1.97
+V4_flat_l,rsi<50 15m,0.0,71,14.22
+V4_flat_l,rsi<50 15m,2.0,71,11.38
+V4_flat_l,rsi<50 15m,5.5,71,6.41
+V4_flat_l,rsi<50 15m,16.0,71,-8.5
+V4_flat_l,rsi<50 5m,0.0,72,13.6
+V4_flat_l,rsi<50 5m,2.0,72,10.72
+V4_flat_l,rsi<50 5m,5.5,72,5.68
+V4_flat_l,rsi<50 5m,16.0,72,-9.44
+V4_flat_l,rsi>50 15m,0.0,46,9.13
+V4_flat_l,rsi>50 15m,2.0,46,7.29
+V4_flat_l,rsi>50 15m,5.5,46,4.07
+V4_flat_l,rsi>50 15m,16.0,46,-5.59
+V4_flat_l,rsi>50 5m,0.0,54,10.03
+V4_flat_l,rsi>50 5m,2.0,54,7.87
+V4_flat_l,rsi>50 5m,5.5,54,4.09
+V4_flat_l,rsi>50 5m,16.0,54,-7.25
+V5_flat_l,none,0.0,83,24.19
+V5_flat_l,none,2.0,83,20.87
+V5_flat_l,none,5.5,83,15.06
+V5_flat_l,none,16.0,83,-2.37
+V5_flat_l,rsi<50 15m,0.0,83,13.19
+V5_flat_l,rsi<50 15m,2.0,83,9.87
+V5_flat_l,rsi<50 15m,5.5,83,4.06
+V5_flat_l,rsi<50 15m,16.0,83,-13.37
+V5_flat_l,rsi<50 5m,0.0,84,12.69
+V5_flat_l,rsi<50 5m,2.0,84,9.33
+V5_flat_l,rsi<50 5m,5.5,84,3.45
+V5_flat_l,rsi<50 5m,16.0,84,-14.19
+V5_flat_l,rsi>50 15m,0.0,54,10.0
+V5_flat_l,rsi>50 15m,2.0,54,7.84
+V5_flat_l,rsi>50 15m,5.5,54,4.06
+V5_flat_l,rsi>50 15m,16.0,54,-7.28
+V5_flat_l,rsi>50 5m,0.0,65,4.78
+V5_flat_l,rsi>50 5m,2.0,65,2.18
+V5_flat_l,rsi>50 5m,5.5,65,-2.37
+V5_flat_l,rsi>50 5m,16.0,65,-16.02
+V6_flat_l,none,0.0,68,15.15
+V6_flat_l,none,2.0,68,12.43
+V6_flat_l,none,5.5,68,7.67
+V6_flat_l,none,16.0,68,-6.61
+V6_flat_l,rsi<50 15m,0.0,66,7.81
+V6_flat_l,rsi<50 15m,2.0,66,5.17
+V6_flat_l,rsi<50 15m,5.5,66,0.55
+V6_flat_l,rsi<50 15m,16.0,66,-13.31
+V6_flat_l,rsi<50 5m,0.0,67,6.94
+V6_flat_l,rsi<50 5m,2.0,67,4.26
+V6_flat_l,rsi<50 5m,5.5,67,-0.43
+V6_flat_l,rsi<50 5m,16.0,67,-14.5
+V6_flat_l,rsi>50 15m,0.0,38,14.84
+V6_flat_l,rsi>50 15m,2.0,38,13.32
+V6_flat_l,rsi>50 15m,5.5,38,10.66
+V6_flat_l,rsi>50 15m,16.0,38,2.68
+V6_flat_l,rsi>50 5m,0.0,45,15.42
+V6_flat_l,rsi>50 5m,2.0,45,13.62
+V6_flat_l,rsi>50 5m,5.5,45,10.47
+V6_flat_l,rsi>50 5m,16.0,45,1.02

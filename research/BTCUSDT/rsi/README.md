@@ -2,7 +2,7 @@
 
 ## Что построено
 
-- 1s-данные `data/BTCUSDT_2_year/aggregate_1s.csv` агрегированы в **5m-бары**
+- 1s-данные `/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv` агрегированы в **5m-бары**
   (235 296 баров, 2024-09-01 .. 2026-11-26).
 - 5m-бары ресемплируются в **15m** и **1h**.
 - Базовая версия: **RSI(14) по Wilder** на close.

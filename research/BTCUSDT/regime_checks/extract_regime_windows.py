@@ -15,7 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-SRC = ROOT / "data/BTCUSDT_2_year/aggregate_1s.csv"
+SRC = Path("/media/sokolovna/D/crypto_data/research_trading_strategy/data/BTCUSDT/aggregate_1s.csv")
 REGIME = ROOT / "research/BTCUSDT/out/regime_lsfb/regime_periods_ema_20_100_c3.csv"
 OUT = Path("/tmp/opencode/regime_windows")
 WARMUP_DAYS = 4
