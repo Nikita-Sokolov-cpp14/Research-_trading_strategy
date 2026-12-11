@@ -41,3 +41,9 @@ data/BNBUSDT/
 
 # Производные файлы исследования
 research/*/out/
+
+# Большие производные файлы WF/OOS (регенерируются, не коммитим)
+research/**/all_configs_test_metrics.csv
+research/**/all_configs_test_summary.csv
+research/**/pooled_test_summary.csv
+research/**/trades_*.csv

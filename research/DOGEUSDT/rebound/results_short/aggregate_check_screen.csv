@@ -1,0 +1,4 @@
+config,scope,rr,trades,net,expectancy,win_rate,pf,dd,max_losses,tp,sl,timeout,gap,avg_hold_h,tpm,other_windows,other_pos
+screen_rebound,selection,4.0,31,-10.67,-0.344,19.4,0.6,14.98,14,6,25,0,0,5.9,34.4,15,5
+screen_rebound,other_rebound,4.0,110,-10.67,-0.097,26.4,0.88,29.89,14,28,81,1,0,3.7,21.2,15,5
+screen_rebound,all_rebound,4.0,141,-21.34,-0.151,24.8,0.81,29.89,14,34,106,1,0,4.2,23.1,15,5

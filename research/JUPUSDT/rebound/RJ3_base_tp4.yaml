@@ -1,0 +1,66 @@
+# JUPUSDT, RJ3 — база без RSI, TP4/SL0.75 (для сравнения; проще для live).
+# Окно отбора: in-sample +0.68% (26 сделок, PF 1.03) — эдж слабый.
+# OOS 13 rebound-окон: +17.41% (97 сделок), PF 1.23, DD 11.30%, серия 9, 7/13 окон,
+# 2026 +6.21, без топ-3 +6.37, худшее окно -3.50. Win rate 27%, холд 3.3 ч.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 360
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.04
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

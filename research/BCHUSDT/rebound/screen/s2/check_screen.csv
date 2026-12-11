@@ -1,0 +1,2 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,config
+300,60,2.0,reversal,0.0,1.0,0,0.05,0.0075,short,screen_rebound_rebound_20260704_20260725

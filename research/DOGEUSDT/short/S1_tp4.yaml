@@ -1,0 +1,65 @@
+# DOGEUSDT, S1 TP4 — short, reversal. Более короткая серия.
+# OOS 15 short-окон: +36.67% (183 сделки), PF 1.27, DD 24.35%, серия 15,
+# 10/15 окон, 2026 +2.46, без топ-3 +25.63.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 180
+  sigma:
+  - 1.5
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.04
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

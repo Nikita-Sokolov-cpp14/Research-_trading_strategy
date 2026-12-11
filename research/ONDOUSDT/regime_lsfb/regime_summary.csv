@@ -1,0 +1,2 @@
+variant,days,years,periods,avg_duration_days,median_duration_days,transitions_per_year,whipsaw_pct,days_long,pct_days_long,mean_ret_long_pct,sum_ret_long_pct,pct_pos_long,days_short,pct_days_short,mean_ret_short_pct,sum_ret_short_pct,pct_pos_short,days_flat,pct_days_flat,mean_ret_flat_pct,sum_ret_flat_pct,pct_pos_flat,days_rebound,pct_days_rebound,mean_ret_rebound_pct,sum_ret_rebound_pct,pct_pos_rebound,causality_mismatches
+ema_20_100_c3,770,2.11,53,14.5,11.0,25.2,5.7,147,19.1,0.023,3.37,43.5,219,28.4,-0.123,-26.97,48.9,232,30.1,0.066,15.33,44.4,172,22.3,-0.039,-6.72,47.1,0

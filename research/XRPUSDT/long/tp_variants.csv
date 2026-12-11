@@ -1,0 +1,8 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,id,rsi_timeframe,rsi_comparison
+60,180,2.5,momentum,0.0,1.0,0,0.04,0.0075,short,C1,,
+60,180,2.5,momentum,0.0,1.0,0,0.04,0.0075,short,C1_gt50_5m,5m,>
+60,180,2.5,momentum,0.0,1.0,0,0.04,0.0075,short,C1_lt50_5m,5m,<
+60,180,2.5,momentum,0.0,1.0,0,0.04,0.0075,short,C1_gt50_15m,15m,>
+60,180,2.5,momentum,0.0,1.0,1,0.04,0.0075,short,C2,,
+60,180,2.5,momentum,0.0,1.0,0,0.05,0.0075,short,C3,,
+60,180,2.5,momentum,0.0,1.0,0,0.04,0.00625,short,C4,,

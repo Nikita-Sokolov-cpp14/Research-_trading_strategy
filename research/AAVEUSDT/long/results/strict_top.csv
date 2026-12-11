@@ -1,0 +1,2 @@
+config,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,rr,trades,net,expectancy,pf,dd,max_losses,fold_net_min,fold_net_max,pos_folds
+300s_w60_s3_rev_p0i1c0_tp3_sl0.75,300,60,3.0,reversal,0.0,1.0,0,0.03,0.0075,4.0,10.0,1.619148936170224,0.1619148936170224,1.2521704552985635,2.140000000000013,2.0,-2.140000000000013,3.759148936170237,1.0

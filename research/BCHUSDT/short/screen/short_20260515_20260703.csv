@@ -1,0 +1,2 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,config
+60,180,2.5,momentum,1.0,0.0,0,0.05,0.0075,long,screen_short_short_20260515_20260703

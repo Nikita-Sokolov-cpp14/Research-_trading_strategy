@@ -1,0 +1,4 @@
+config,scope,rr,trades,net,expectancy,win_rate,pf,dd,max_losses,tp,sl,timeout,gap,avg_hold_h,tpm,other_windows,other_pos
+S_2026_ct,selection,4.0,42,-11.19,-0.266,21.4,0.68,23.54,22,9,33,0,0,3.2,38.2,13,3
+S_2026_ct,other_short,4.0,359,-81.55,-0.227,22.6,0.73,93.73,20,80,276,3,0,2.8,48.1,13,3
+S_2026_ct,all_short,4.0,401,-92.74,-0.231,22.4,0.72,97.04,22,89,309,3,0,2.8,46.8,13,3

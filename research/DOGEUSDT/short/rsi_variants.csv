@@ -1,0 +1,2 @@
+id,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,max_hold_sec
+SS1_tp8,300,180,1.5,reversal,1.0,1.0,1,0.08,0.0075,short,172800

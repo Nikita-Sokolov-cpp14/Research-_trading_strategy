@@ -1,0 +1,67 @@
+# DOTUSDT, DL1 — long, long momentum 60s/W360/σ3 TP6/SL0.75. ОСНОВНОЙ.
+# Окно отбора (2026-09-12..2026-10-16): +14.16% (12 сделок, PF 2.65).
+# OOS 3 long-окна: +19.10% (52 сделки), PF 1.45, DD 13.58%, серия 11, 3/3 окон,
+# без топ-3 +2.06, худшее окно +4.55 (все в плюсе). Win rate 23%, холд 2.1 ч.
+# Long-режим у DOT редкий: 4 периода / 84 дня.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 360
+  sigma:
+  - 3.0
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.06
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - long
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 15
+  test_days: 7
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

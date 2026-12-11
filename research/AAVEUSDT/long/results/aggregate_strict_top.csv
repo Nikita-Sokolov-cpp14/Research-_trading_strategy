@@ -1,0 +1,4 @@
+config,scope,rr,trades,net,expectancy,win_rate,pf,dd,max_losses,tp,sl,timeout,gap,avg_hold_h,tpm,other_windows,other_pos
+300s_w60_s3_rev_p0i1c0_tp3_sl0.75,selection,4.0,25,-4.25,-0.17,24.0,0.79,9.63,9,6,19,0,0,3.7,26.8,7,1
+300s_w60_s3_rev_p0i1c0_tp3_sl0.75,other_long,4.0,42,-21.58,-0.514,14.3,0.43,29.63,20,6,35,1,0,2.7,7.9,7,1
+300s_w60_s3_rev_p0i1c0_tp3_sl0.75,all_long,4.0,67,-25.83,-0.386,17.9,0.55,36.04,20,12,54,1,0,3.1,10.7,7,1

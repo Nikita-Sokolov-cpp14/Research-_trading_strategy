@@ -1,0 +1,16 @@
+variant,filter,scope,trades,net,expectancy,win_rate,pf,dd,max_losses,avg_hold_h,positive_windows
+F1_screen,none,selection,19,2.67,0.141,21.1,1.17,8.56,8,2.7,
+F1_screen,none,other_flat,101,3.69,0.037,20.8,1.04,24.08,11,6.3,4.0
+F1_screen,none,all_flat,120,6.36,0.053,20.8,1.06,24.08,11,5.8,
+F1_screen,rsi<50 15m,selection,9,-3.88,-0.431,11.1,0.55,5.35,5,1.9,
+F1_screen,rsi<50 15m,other_flat,53,-2.34,-0.044,20.8,0.95,13.11,9,7.8,5.0
+F1_screen,rsi<50 15m,all_flat,62,-6.22,-0.1,19.4,0.88,15.65,10,7.0,
+F1_screen,rsi<50 5m,selection,9,-3.88,-0.431,11.1,0.55,5.35,5,2.2,
+F1_screen,rsi<50 5m,other_flat,68,9.12,0.134,23.5,1.16,16.32,9,6.8,4.0
+F1_screen,rsi<50 5m,all_flat,77,5.24,0.068,22.1,1.08,16.32,10,6.3,
+F1_screen,rsi>50 15m,selection,14,2.27,0.162,21.4,1.19,8.56,8,2.8,
+F1_screen,rsi>50 15m,other_flat,89,10.78,0.121,22.5,1.15,24.48,16,6.3,4.0
+F1_screen,rsi>50 15m,all_flat,103,13.05,0.127,22.3,1.15,24.48,16,5.8,
+F1_screen,rsi>50 5m,selection,16,5.88,0.367,25.0,1.46,8.56,8,2.6,
+F1_screen,rsi>50 5m,other_flat,96,3.29,0.034,20.8,1.04,22.21,9,6.2,5.0
+F1_screen,rsi>50 5m,all_flat,112,9.17,0.082,21.4,1.1,22.21,9,5.7,

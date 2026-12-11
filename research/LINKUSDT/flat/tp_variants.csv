@@ -1,0 +1,7 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,id,rsi_timeframe,rsi_comparison
+60,180,2.5,reversal,1.0,0.0,1,0.05,0.005,long,F_screen_long,,
+60,180,2.5,reversal,1.0,0.0,1,0.05,0.005,long,F_screen_long_rsi_gt50_5m,5m,>
+60,180,2.5,reversal,1.0,0.0,1,0.05,0.005,long,F_screen_long_rsi_lt50_5m,5m,<
+60,360,2.5,momentum,1.0,0.0,1,0.05,0.00625,short,F_alt_short,,
+60,360,2.5,momentum,1.0,0.0,1,0.05,0.00625,short,F_alt_short_rsi_gt50_5m,5m,>
+60,360,2.5,momentum,1.0,0.0,1,0.05,0.00625,short,F_alt_short_rsi_lt50_5m,5m,<

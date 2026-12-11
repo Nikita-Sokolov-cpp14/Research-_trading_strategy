@@ -1,0 +1,21 @@
+variant,filter,fee_bps,trades,net
+F1_screen,none,0.0,101,36.01
+F1_screen,none,2.0,101,31.97
+F1_screen,none,5.5,101,24.9
+F1_screen,none,16.0,101,3.69
+F1_screen,rsi<50 15m,0.0,53,14.62
+F1_screen,rsi<50 15m,2.0,53,12.5
+F1_screen,rsi<50 15m,5.5,53,8.79
+F1_screen,rsi<50 15m,16.0,53,-2.34
+F1_screen,rsi<50 5m,0.0,68,30.88
+F1_screen,rsi<50 5m,2.0,68,28.16
+F1_screen,rsi<50 5m,5.5,68,23.4
+F1_screen,rsi<50 5m,16.0,68,9.12
+F1_screen,rsi>50 15m,0.0,89,39.26
+F1_screen,rsi>50 15m,2.0,89,35.7
+F1_screen,rsi>50 15m,5.5,89,29.47
+F1_screen,rsi>50 15m,16.0,89,10.78
+F1_screen,rsi>50 5m,0.0,96,34.01
+F1_screen,rsi>50 5m,2.0,96,30.17
+F1_screen,rsi>50 5m,5.5,96,23.45
+F1_screen,rsi>50 5m,16.0,96,3.29

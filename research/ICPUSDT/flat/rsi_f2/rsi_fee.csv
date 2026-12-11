@@ -1,0 +1,21 @@
+variant,filter,fee_bps,trades,net
+F2_rev,none,0.0,17,9.5
+F2_rev,none,2.0,17,8.82
+F2_rev,none,5.5,17,7.63
+F2_rev,none,16.0,17,4.06
+F2_rev,rsi<50 15m,0.0,16,5.5
+F2_rev,rsi<50 15m,2.0,16,4.86
+F2_rev,rsi<50 15m,5.5,16,3.74
+F2_rev,rsi<50 15m,16.0,16,0.38
+F2_rev,rsi<50 5m,0.0,14,2.0
+F2_rev,rsi<50 5m,2.0,14,1.44
+F2_rev,rsi<50 5m,5.5,14,0.46
+F2_rev,rsi<50 5m,16.0,14,-2.48
+F2_rev,rsi>50 15m,0.0,5,6.5
+F2_rev,rsi>50 15m,2.0,5,6.3
+F2_rev,rsi>50 15m,5.5,5,5.95
+F2_rev,rsi>50 15m,16.0,5,4.9
+F2_rev,rsi>50 5m,0.0,13,11.5
+F2_rev,rsi>50 5m,2.0,13,10.98
+F2_rev,rsi>50 5m,5.5,13,10.07
+F2_rev,rsi>50 5m,16.0,13,7.34

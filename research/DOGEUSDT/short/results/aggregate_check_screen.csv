@@ -1,0 +1,4 @@
+config,scope,rr,trades,net,expectancy,win_rate,pf,dd,max_losses,tp,sl,timeout,gap,avg_hold_h,tpm,other_windows,other_pos
+screen_short,selection,4.0,26,-0.88,-0.034,30.8,0.95,4.79,4,6,17,3,0,15.7,19.5,15,8
+screen_short,other_short,4.0,194,21.51,0.111,32.5,1.15,26.43,14,60,131,3,0,5.0,24.0,15,8
+screen_short,all_short,4.0,220,20.63,0.094,32.3,1.13,26.43,14,66,148,6,0,6.2,23.4,15,8

@@ -1,0 +1,2 @@
+config,interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,rr,trades,net,expectancy,pf,dd,max_losses,fold_net_min,fold_net_max,pos_folds
+300s_w360_s1.5_mom_p1i1c1_tp5_sl0.75,300,360,1.5,momentum,1.0,1.0,1,0.05,0.0075,6.666666666666667,10.0,6.549999999999957,0.6549999999999957,1.8744993324432464,3.2100000000000186,3.0,0.0,6.549999999999957,1.0

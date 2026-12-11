@@ -1,0 +1,15 @@
+metric,median,mean,std,min,max,pct_profitable_folds
+test_net_pnl_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_expectancy_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_weighted_expectancy_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_weighted_net_pnl_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_trades_per_month,0.0,0.0,0.0,0.0,0.0,0.0
+test_max_consecutive_losses,0.0,0.0,0.0,0.0,0.0,0.0
+test_num_trades,0.0,0.0,0.0,0.0,0.0,0.0
+test_win_rate,0.0,0.0,0.0,0.0,0.0,0.0
+test_profit_factor,0.0,0.0,0.0,0.0,0.0,0.0
+test_sharpe_trades,0.0,0.0,0.0,0.0,0.0,0.0
+test_max_drawdown_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_calmar,0.0,0.0,0.0,0.0,0.0,0.0
+test_time_in_pos_pct,0.0,0.0,0.0,0.0,0.0,0.0
+test_avg_hold_sec,0.0,0.0,0.0,0.0,0.0,0.0

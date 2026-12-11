@@ -1,0 +1,6 @@
+interval_sec,window_size,sigma,signal_mode,pz_weight,intz_weight,confirm_intervals,take_profit,stop_loss,direction,id,rsi_timeframe,rsi_comparison
+300,60,2.0,reversal,0.0,1.0,0,0.05,0.0075,short,F,,
+300,60,2.0,reversal,0.0,1.0,0,0.05,0.0075,short,F_gt50_5m,5m,>
+300,60,2.0,reversal,0.0,1.0,0,0.05,0.0075,short,F_lt50_5m,5m,<
+300,60,2.0,reversal,0.0,1.0,1,0.05,0.0075,short,F_c1,,
+300,60,2.0,reversal,0.0,1.0,0,0.05,0.00625,short,F_sl0625,,

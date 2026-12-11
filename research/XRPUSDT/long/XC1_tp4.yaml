@@ -1,0 +1,67 @@
+# XRPUSDT, XC1 — SHORT внутри long-режима (counter-trend), TP4/SL0.75.
+# Окно отбора (long alt): 2026-08-29..2026-09-12, 2×8/4.
+# In-sample: +3.60% (27 сделок, PF 1.17); WF strict +5.70 (12 сделок, 2/2 фолда).
+# OOS 6 длинных окон: +36.08% (153 сделки), PF 1.31, DD 15.15%, серия 9,
+# 5/6 окон, 2026 +5.99, без топ-3 +25.04, худшее окно -3.85. Самый ровный.
+params:
+  interval_sec:
+  - 60
+  window_size:
+  - 180
+  sigma:
+  - 2.5
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.04
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 8
+  test_days: 4
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

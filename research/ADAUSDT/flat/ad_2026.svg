@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1040" height="520" fill="#fff"/>
+<rect x="197.1" y="50" width="14.8" height="410" fill="#e8f1fb"/>
+<rect x="254.2" y="50" width="6.4" height="410" fill="#e8f1fb"/>
+<rect x="360.1" y="50" width="21.2" height="410" fill="#e8f1fb"/>
+<rect x="610.0" y="50" width="16.9" height="410" fill="#e8f1fb"/>
+<rect x="675.6" y="50" width="38.1" height="410" fill="#e8f1fb"/>
+<text x="360.1" y="66" font-size="12" fill="#5b7fa6">flat-окна 2026</text>
+<line x1="70" y1="405.3" x2="790" y2="405.3" stroke="#e6e6e6"/>
+<text x="62" y="409.3" text-anchor="end" font-size="12" fill="#444">0%</text>
+<line x1="70" y1="350.7" x2="790" y2="350.7" stroke="#e6e6e6"/>
+<text x="62" y="354.7" text-anchor="end" font-size="12" fill="#444">+2%</text>
+<line x1="70" y1="296.0" x2="790" y2="296.0" stroke="#e6e6e6"/>
+<text x="62" y="300.0" text-anchor="end" font-size="12" fill="#444">+4%</text>
+<line x1="70" y1="241.3" x2="790" y2="241.3" stroke="#e6e6e6"/>
+<text x="62" y="245.3" text-anchor="end" font-size="12" fill="#444">+6%</text>
+<line x1="70" y1="186.7" x2="790" y2="186.7" stroke="#e6e6e6"/>
+<text x="62" y="190.7" text-anchor="end" font-size="12" fill="#444">+8%</text>
+<line x1="70" y1="132.0" x2="790" y2="132.0" stroke="#e6e6e6"/>
+<text x="62" y="136.0" text-anchor="end" font-size="12" fill="#444">+10%</text>
+<line x1="70" y1="77.3" x2="790" y2="77.3" stroke="#e6e6e6"/>
+<text x="62" y="81.3" text-anchor="end" font-size="12" fill="#444">+12%</text>
+<line x1="70" y1="405.3" x2="790" y2="405.3" stroke="#888"/>
+<line x1="70.0" y1="460" x2="70.0" y2="464" stroke="#999"/>
+<text x="70.0" y="478" text-anchor="middle" font-size="11" fill="#444">01</text>
+<line x1="135.6" y1="460" x2="135.6" y2="464" stroke="#999"/>
+<text x="135.6" y="478" text-anchor="middle" font-size="11" fill="#444">02</text>
+<line x1="194.9" y1="460" x2="194.9" y2="464" stroke="#999"/>
+<text x="194.9" y="478" text-anchor="middle" font-size="11" fill="#444">03</text>
+<line x1="260.6" y1="460" x2="260.6" y2="464" stroke="#999"/>
+<text x="260.6" y="478" text-anchor="middle" font-size="11" fill="#444">04</text>
+<line x1="324.1" y1="460" x2="324.1" y2="464" stroke="#999"/>
+<text x="324.1" y="478" text-anchor="middle" font-size="11" fill="#444">05</text>
+<line x1="389.8" y1="460" x2="389.8" y2="464" stroke="#999"/>
+<text x="389.8" y="478" text-anchor="middle" font-size="11" fill="#444">06</text>
+<line x1="453.3" y1="460" x2="453.3" y2="464" stroke="#999"/>
+<text x="453.3" y="478" text-anchor="middle" font-size="11" fill="#444">07</text>
+<line x1="518.9" y1="460" x2="518.9" y2="464" stroke="#999"/>
+<text x="518.9" y="478" text-anchor="middle" font-size="11" fill="#444">08</text>
+<line x1="584.6" y1="460" x2="584.6" y2="464" stroke="#999"/>
+<text x="584.6" y="478" text-anchor="middle" font-size="11" fill="#444">09</text>
+<line x1="648.1" y1="460" x2="648.1" y2="464" stroke="#999"/>
+<text x="648.1" y="478" text-anchor="middle" font-size="11" fill="#444">10</text>
+<line x1="713.8" y1="460" x2="713.8" y2="464" stroke="#999"/>
+<text x="713.8" y="478" text-anchor="middle" font-size="11" fill="#444">11</text>
+<line x1="777.3" y1="460" x2="777.3" y2="464" stroke="#999"/>
+<text x="777.3" y="478" text-anchor="middle" font-size="11" fill="#444">12</text>
+<text x="430.0" y="506" text-anchor="middle" font-size="12" fill="#444">2026 (весь год — OOS для AD1)</text>
+<polyline points="70.0,405.3 620.7,405.3 620.7,86.1 622.9,86.1 622.9,115.3 623.1,115.3 623.1,144.6 623.1,144.6 623.1,173.8 623.2,173.8 623.2,203.1 623.3,203.1 623.3,232.3 624.2,232.3 624.2,261.6 691.9,261.6 691.9,290.8 790.0,290.8" fill="none" stroke="#1f77b4" stroke-width="2.4"/>
+<line x1="805" y1="90" x2="835" y2="90" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="843" y="94" font-size="14" fill="#222">AD1 TP12: +4.19 п.п.</text>
+<polyline points="70.0,405.3 620.7,405.3 620.7,195.4 622.2,195.4 622.2,224.7 691.9,224.7 691.9,253.9 790.0,253.9" fill="none" stroke="#2ca02c" stroke-width="2.4"/>
+<line x1="805" y1="116" x2="835" y2="116" stroke="#2ca02c" stroke-width="2.5"/>
+<text x="843" y="120" font-size="14" fill="#222">AD2 TP8: +5.54 п.п.</text>
+<text x="70" y="32" font-size="15" font-weight="bold">ADAUSDT, AD1/AD2 в 2026: только flat-режим, 8 и 3 сделки</text>
+</svg>

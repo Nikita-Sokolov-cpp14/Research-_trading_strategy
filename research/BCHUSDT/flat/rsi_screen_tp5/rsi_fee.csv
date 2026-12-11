@@ -1,0 +1,21 @@
+variant,filter,fee_bps,trades,net
+FS_tp5,none,0.0,67,38.97
+FS_tp5,none,2.0,67,36.29
+FS_tp5,none,5.5,67,31.6
+FS_tp5,none,16.0,67,17.53
+FS_tp5,rsi<50 15m,0.0,57,27.47
+FS_tp5,rsi<50 15m,2.0,57,25.19
+FS_tp5,rsi<50 15m,5.5,57,21.2
+FS_tp5,rsi<50 15m,16.0,57,9.23
+FS_tp5,rsi<50 5m,0.0,53,23.97
+FS_tp5,rsi<50 5m,2.0,53,21.85
+FS_tp5,rsi<50 5m,5.5,53,18.14
+FS_tp5,rsi<50 5m,16.0,53,7.01
+FS_tp5,rsi>50 15m,0.0,37,24.42
+FS_tp5,rsi>50 15m,2.0,37,22.94
+FS_tp5,rsi>50 15m,5.5,37,20.35
+FS_tp5,rsi>50 15m,16.0,37,12.58
+FS_tp5,rsi>50 5m,0.0,45,33.44
+FS_tp5,rsi>50 5m,2.0,45,31.64
+FS_tp5,rsi>50 5m,5.5,45,28.49
+FS_tp5,rsi>50 5m,16.0,45,19.04

@@ -1,0 +1,16 @@
+variant,filter,scope,trades,net,expectancy,win_rate,pf,dd,max_losses,avg_hold_h,positive_windows
+RL1_tp3,none,selection,16,-2.12,-0.132,25.0,0.83,6.42,6,2.4,
+RL1_tp3,none,other_rebound,93,20.44,0.22,34.4,1.32,8.02,7,3.3,8.0
+RL1_tp3,none,all_rebound,109,18.32,0.168,33.0,1.24,8.56,8,3.2,
+RL1_tp3,rsi<50 15m,selection,1,2.68,2.68,100.0,999.0,0.0,0,0.6,
+RL1_tp3,rsi<50 15m,other_rebound,6,1.08,0.18,33.3,1.25,3.21,3,9.6,2.0
+RL1_tp3,rsi<50 15m,all_rebound,7,3.76,0.537,42.9,1.88,3.21,3,8.3,
+RL1_tp3,rsi<50 5m,selection,4,6.97,1.743,75.0,7.51,1.07,1,0.9,
+RL1_tp3,rsi<50 5m,other_rebound,12,5.91,0.493,41.7,1.79,4.28,4,6.0,3.0
+RL1_tp3,rsi<50 5m,all_rebound,16,12.88,0.805,50.0,2.5,4.28,4,4.7,
+RL1_tp3,rsi>50 15m,selection,14,-3.73,-0.266,21.4,0.68,6.42,6,2.7,
+RL1_tp3,rsi>50 15m,other_rebound,91,18.83,0.207,34.1,1.3,6.95,6,2.9,8.0
+RL1_tp3,rsi>50 15m,all_rebound,105,15.1,0.144,32.4,1.2,9.63,9,2.8,
+RL1_tp3,rsi>50 5m,selection,17,-3.19,-0.188,23.5,0.77,7.49,7,2.2,
+RL1_tp3,rsi>50 5m,other_rebound,90,16.15,0.179,33.3,1.25,8.02,7,3.6,7.0
+RL1_tp3,rsi>50 5m,all_rebound,107,12.96,0.121,31.8,1.17,8.56,8,3.4,

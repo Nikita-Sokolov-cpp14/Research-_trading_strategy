@@ -1,0 +1,70 @@
+# NEARUSDT, NL1 — flat, short reversal 300s/W60/σ2 TP6/SL0.75. ОСНОВНОЙ.
+# Окно отбора: 2026-06-13..2026-07-31 (TP6 in-sample +10.12%, 58 сделок, PF 1.21;
+# TP5 на этом окне был -4.16 — TP6 подтверждён).
+# OOS 8 flat-окон: +19.74% (131 сделка), PF 1.17, DD 16.53%, серия 11, 5/8 окон,
+# 2026 +18.34, без топ-3 +2.70, худшее окно -4.45. Win rate 18.3%, холд 5.6 ч.
+# Окно 2026-10-26 даёт +18.21 из +19.74 — концентрация по окнам высокая.
+
+# Внимание! Половина нормального объема.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 60
+  sigma:
+  - 2.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.06
+  stop_loss:
+  - 0.0075
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

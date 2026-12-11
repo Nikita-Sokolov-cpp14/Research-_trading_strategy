@@ -1,0 +1,65 @@
+# LINKUSDT, RB4 — rebound, short reversal, TP6 / SL1.0 (минимальная серия).
+# OOS 8 rebound-окон: +18.49% (21 сделка), PF 2.08, DD 5.28%, серия 4,
+# 7/8 окон, 2026 +6.73, без топ-3 +1.45, ср. удержание 17.6 ч. Мало сделок.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 360
+  sigma:
+  - 3.0
+  signal_mode:
+  - reversal
+  pz_weight:
+  - 1.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 0
+  take_profit:
+  - 0.06
+  stop_loss:
+  - 0.01
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 20
+  test_days: 8
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true

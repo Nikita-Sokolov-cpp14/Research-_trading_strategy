@@ -1,0 +1,66 @@
+# ADAUSDT, AL1 — SHORT внутри long-режима, 300s/W60/σ3 TP12/SL0.5.
+# Окно отбора: 2026-09-21..2026-10-13 (in-sample +7.71%, 12 сделок, PF 2.05).
+# OOS 7 long-окон: +26.58% (25 сделок), PF 2.80, DD 5.74%, серия 7, 6/7 окон,
+# 2026 +1.69, без топ-3 -5.45, худшее окно -3.28. Мало сделок.
+params:
+  interval_sec:
+  - 300
+  window_size:
+  - 60
+  sigma:
+  - 3.0
+  signal_mode:
+  - momentum
+  pz_weight:
+  - 0.0
+  intz_weight:
+  - 1.0
+  confirm_intervals:
+  - 1
+  take_profit:
+  - 0.12
+  stop_loss:
+  - 0.005
+  price_source:
+  - vwap
+  direction:
+  - short
+  trend_ema_span:
+  - 0
+  trend_filter_mode:
+  - aligned
+  trend_strength_min:
+  - 0.0
+  autocorr_window:
+  - 0
+  autocorr_mode:
+  - follow
+  autocorr_threshold:
+  - 0.0
+  vol_window:
+  - 0
+  vol_ratio_min:
+  - 0.0
+  vol_ratio_max:
+  - 1000000000.0
+  vol24_max:
+  - 0.0
+  vol1h_max:
+  - 0.0
+  volspike_max:
+  - 0.0
+  max_hold_sec:
+  - 172800
+walk_forward:
+  n_folds: 2
+  walk_forward_mode: rolling
+  train_days: 10
+  test_days: 5
+  objective: expectancy
+  min_trades: 3
+  min_profit_factor: 0.0
+  min_total_trades: 0
+  max_gap_sec: 3600
+backtest:
+  fee_bps: 16
+  conservative_intrabar: true
