@@ -1,0 +1,55 @@
+{
+  "market": {
+    "trades": 1804,
+    "net_pp": 565.22,
+    "pf": 1.451,
+    "max_drawdown_pp": 51.3,
+    "dd_peak_ts": "2025-12-09 16:56:05+00:00",
+    "dd_trough_ts": "2026-01-25 03:30:47+00:00",
+    "dd_year": 2026,
+    "max_consecutive_losses": 28,
+    "avg_loss_streak": 4.17,
+    "median_loss_streak": 3.0,
+    "win_rate_pct": 25.94,
+    "avg_hold_h": 7.54,
+    "share_any_pct": 55.07,
+    "mean_open": 0.749,
+    "max_open": 5,
+    "max_weighted_exposure": 4.0,
+    "share_by_count_pct": {
+      "0": 44.93,
+      "1": 38.85,
+      "2": 12.93,
+      "3": 2.97,
+      "4": 0.29,
+      "5": 0.02
+    }
+  },
+  "limit": {
+    "trades": 1770,
+    "net_pp": 533.0,
+    "pf": 1.446,
+    "max_drawdown_pp": 40.39,
+    "dd_peak_ts": "2025-12-09 16:50:56+00:00",
+    "dd_trough_ts": "2026-01-24 16:09:50+00:00",
+    "dd_year": 2026,
+    "max_consecutive_losses": 26,
+    "avg_loss_streak": 4.3,
+    "median_loss_streak": 3.0,
+    "win_rate_pct": 25.14,
+    "avg_hold_h": 7.46,
+    "share_any_pct": 54.53,
+    "mean_open": 0.726,
+    "max_open": 5,
+    "max_weighted_exposure": 4.0,
+    "share_by_count_pct": {
+      "0": 45.47,
+      "1": 39.22,
+      "2": 12.84,
+      "3": 2.2,
+      "4": 0.25,
+      "5": 0.02
+    }
+  },
+  "delta_net_pp": -32.22
+}

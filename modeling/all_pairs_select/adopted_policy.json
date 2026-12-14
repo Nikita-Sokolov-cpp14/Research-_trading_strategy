@@ -1,0 +1,75 @@
+{
+  "adopted_at": "2026-12-14",
+  "rule": "limit N=5, T=5 for BTC/BCH/ETH/NEAR/DOT; market-only for the other pairs",
+  "fees_bps": {
+    "market_per_side": 16.0,
+    "limit_per_side": 6.4
+  },
+  "params": {
+    "N": 5,
+    "T_sec": 5
+  },
+  "pairs": {
+    "1000PEPEUSDT": {
+      "mode": "market"
+    },
+    "ADAUSDT": {
+      "mode": "market"
+    },
+    "BCHUSDT": {
+      "mode": "limit",
+      "N": 5,
+      "T": 5
+    },
+    "BTCUSDT": {
+      "mode": "limit",
+      "N": 5,
+      "T": 5
+    },
+    "DOGEUSDT": {
+      "mode": "market"
+    },
+    "DOTUSDT": {
+      "mode": "limit",
+      "N": 5,
+      "T": 5
+    },
+    "ETHUSDT": {
+      "mode": "limit",
+      "N": 5,
+      "T": 5
+    },
+    "JUPUSDT": {
+      "mode": "market"
+    },
+    "MNTUSDT": {
+      "mode": "market"
+    },
+    "NEARUSDT": {
+      "mode": "limit",
+      "N": 5,
+      "T": 5
+    },
+    "OPUSDT": {
+      "mode": "market"
+    },
+    "XRPUSDT": {
+      "mode": "market"
+    },
+    "ZROUSDT": {
+      "mode": "market"
+    }
+  },
+  "expected": {
+    "trades": 1816,
+    "net_pp": 591.38,
+    "pf": 1.474,
+    "max_drawdown_pp": 46.54,
+    "max_consecutive_losses": 28,
+    "avg_loss_streak": 4.15,
+    "win_rate_pct": 25.88,
+    "share_any_pct": 54.67,
+    "mean_open": 0.738,
+    "max_open": 5
+  }
+}

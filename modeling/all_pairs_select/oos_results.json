@@ -1,0 +1,14 @@
+{
+  "train_2025": {
+    "oos_2026_net": 301.56,
+    "market_2026_net": 293.35,
+    "common_2026_net": 303.87,
+    "insample_individual_2026_net": 339.68
+  },
+  "train_2024_2025": {
+    "oos_2026_net": 303.17,
+    "market_2026_net": 293.35,
+    "common_2026_net": 303.87,
+    "insample_individual_2026_net": 339.68
+  }
+}

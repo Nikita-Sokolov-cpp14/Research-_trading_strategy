@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="780" viewBox="0 0 1250 780" font-family="DejaVu Sans, Arial">
+<rect width="1250" height="780" fill="#ffffff"/>
+<text x="90" y="38" font-size="22" font-weight="bold">BTCUSDT: лимитные ордера, N=10 (1.0 USDT), время ожидания</text>
+<text x="90" y="64" font-size="13" fill="#555">Базовая линия (рынок/рынок, fee 16 bps): +29.19 п.п. · fee лимита 6.4 bps · данные 2024-09-01..2026-11-26</text>
+<text x="90" y="84" font-size="13" fill="#1565c0">Лучшее: T=5 c → +40.35 п.п. (PF 1.497, DD 12.17, серия 12)</text>
+<line x1="90" y1="420.0" x2="1210" y2="420.0" stroke="#eee"/>
+<text x="80" y="425.0" font-size="11" fill="#666" text-anchor="end">-3</text>
+<line x1="90" y1="345.0" x2="1210" y2="345.0" stroke="#eee"/>
+<text x="80" y="350.0" font-size="11" fill="#666" text-anchor="end">8</text>
+<line x1="90" y1="270.0" x2="1210" y2="270.0" stroke="#eee"/>
+<text x="80" y="275.0" font-size="11" fill="#666" text-anchor="end">20</text>
+<line x1="90" y1="195.0" x2="1210" y2="195.0" stroke="#eee"/>
+<text x="80" y="200.0" font-size="11" fill="#666" text-anchor="end">32</text>
+<line x1="90" y1="120.0" x2="1210" y2="120.0" stroke="#eee"/>
+<text x="80" y="125.0" font-size="11" fill="#666" text-anchor="end">44</text>
+<line x1="90" y1="212.2" x2="1210" y2="212.2" stroke="#c62828" stroke-dasharray="6,4"/>
+<text x="1205" y="206.2" font-size="11" fill="#c62828" text-anchor="end">baseline +29.19</text>
+<text x="90" y="114" font-size="13" fill="#333">Net, п.п.: оба конфига (синий), F1t3 (оранжевый), S1 (зелёный)</text>
+<polyline points="90.0,145.4 150.6,145.6 193.6,145.3 226.9,140.7 254.2,146.8 297.1,145.0 330.5,144.5 391.1,186.4 434.1,163.7 494.6,186.8 555.2,185.6 598.2,184.8 658.8,170.8 701.8,175.4 762.4,175.4 838.7,157.7 942.3,151.5 1106.4,164.0 1210.0,173.2" fill="none" stroke="#1565c0" stroke-width="2.6"/>
+<circle cx="90.0" cy="145.4" r="2.4" fill="#1565c0"/>
+<circle cx="150.6" cy="145.6" r="2.4" fill="#1565c0"/>
+<circle cx="193.6" cy="145.3" r="2.4" fill="#1565c0"/>
+<circle cx="226.9" cy="140.7" r="2.4" fill="#1565c0"/>
+<circle cx="254.2" cy="146.8" r="2.4" fill="#1565c0"/>
+<circle cx="297.1" cy="145.0" r="2.4" fill="#1565c0"/>
+<circle cx="330.5" cy="144.5" r="2.4" fill="#1565c0"/>
+<circle cx="391.1" cy="186.4" r="2.4" fill="#1565c0"/>
+<circle cx="434.1" cy="163.7" r="2.4" fill="#1565c0"/>
+<circle cx="494.6" cy="186.8" r="2.4" fill="#1565c0"/>
+<circle cx="555.2" cy="185.6" r="2.4" fill="#1565c0"/>
+<circle cx="598.2" cy="184.8" r="2.4" fill="#1565c0"/>
+<circle cx="658.8" cy="170.8" r="2.4" fill="#1565c0"/>
+<circle cx="701.8" cy="175.4" r="2.4" fill="#1565c0"/>
+<circle cx="762.4" cy="175.4" r="2.4" fill="#1565c0"/>
+<circle cx="838.7" cy="157.7" r="2.4" fill="#1565c0"/>
+<circle cx="942.3" cy="151.5" r="2.4" fill="#1565c0"/>
+<circle cx="1106.4" cy="164.0" r="2.4" fill="#1565c0"/>
+<circle cx="1210.0" cy="173.2" r="2.4" fill="#1565c0"/>
+<polyline points="90.0,288.6 150.6,284.6 193.6,285.6 226.9,282.5 254.2,289.7 297.1,290.0 330.5,289.6 391.1,293.7 434.1,293.5 494.6,297.3 555.2,295.2 598.2,295.5 658.8,305.7 701.8,310.3 762.4,310.4 838.7,289.8 942.3,282.3 1106.4,289.3 1210.0,293.1" fill="none" stroke="#ef6c00" stroke-width="1.7"/>
+<circle cx="90.0" cy="288.6" r="2.4" fill="#ef6c00"/>
+<circle cx="150.6" cy="284.6" r="2.4" fill="#ef6c00"/>
+<circle cx="193.6" cy="285.6" r="2.4" fill="#ef6c00"/>
+<circle cx="226.9" cy="282.5" r="2.4" fill="#ef6c00"/>
+<circle cx="254.2" cy="289.7" r="2.4" fill="#ef6c00"/>
+<circle cx="297.1" cy="290.0" r="2.4" fill="#ef6c00"/>
+<circle cx="330.5" cy="289.6" r="2.4" fill="#ef6c00"/>
+<circle cx="391.1" cy="293.7" r="2.4" fill="#ef6c00"/>
+<circle cx="434.1" cy="293.5" r="2.4" fill="#ef6c00"/>
+<circle cx="494.6" cy="297.3" r="2.4" fill="#ef6c00"/>
+<circle cx="555.2" cy="295.2" r="2.4" fill="#ef6c00"/>
+<circle cx="598.2" cy="295.5" r="2.4" fill="#ef6c00"/>
+<circle cx="658.8" cy="305.7" r="2.4" fill="#ef6c00"/>
+<circle cx="701.8" cy="310.3" r="2.4" fill="#ef6c00"/>
+<circle cx="762.4" cy="310.4" r="2.4" fill="#ef6c00"/>
+<circle cx="838.7" cy="289.8" r="2.4" fill="#ef6c00"/>
+<circle cx="942.3" cy="282.3" r="2.4" fill="#ef6c00"/>
+<circle cx="1106.4" cy="289.3" r="2.4" fill="#ef6c00"/>
+<circle cx="1210.0" cy="293.1" r="2.4" fill="#ef6c00"/>
+<polyline points="90.0,256.2 150.6,260.4 193.6,259.0 226.9,257.5 254.2,256.4 297.1,254.3 330.5,254.3 391.1,292.0 434.1,269.5 494.6,288.8 555.2,289.6 598.2,288.6 658.8,264.5 701.8,264.4 762.4,264.3 838.7,267.2 942.3,268.4 1106.4,273.9 1210.0,279.5" fill="none" stroke="#2e7d32" stroke-width="1.7"/>
+<circle cx="90.0" cy="256.2" r="2.4" fill="#2e7d32"/>
+<circle cx="150.6" cy="260.4" r="2.4" fill="#2e7d32"/>
+<circle cx="193.6" cy="259.0" r="2.4" fill="#2e7d32"/>
+<circle cx="226.9" cy="257.5" r="2.4" fill="#2e7d32"/>
+<circle cx="254.2" cy="256.4" r="2.4" fill="#2e7d32"/>
+<circle cx="297.1" cy="254.3" r="2.4" fill="#2e7d32"/>
+<circle cx="330.5" cy="254.3" r="2.4" fill="#2e7d32"/>
+<circle cx="391.1" cy="292.0" r="2.4" fill="#2e7d32"/>
+<circle cx="434.1" cy="269.5" r="2.4" fill="#2e7d32"/>
+<circle cx="494.6" cy="288.8" r="2.4" fill="#2e7d32"/>
+<circle cx="555.2" cy="289.6" r="2.4" fill="#2e7d32"/>
+<circle cx="598.2" cy="288.6" r="2.4" fill="#2e7d32"/>
+<circle cx="658.8" cy="264.5" r="2.4" fill="#2e7d32"/>
+<circle cx="701.8" cy="264.4" r="2.4" fill="#2e7d32"/>
+<circle cx="762.4" cy="264.3" r="2.4" fill="#2e7d32"/>
+<circle cx="838.7" cy="267.2" r="2.4" fill="#2e7d32"/>
+<circle cx="942.3" cy="268.4" r="2.4" fill="#2e7d32"/>
+<circle cx="1106.4" cy="273.9" r="2.4" fill="#2e7d32"/>
+<circle cx="1210.0" cy="279.5" r="2.4" fill="#2e7d32"/>
+<circle cx="226.9" cy="140.7" r="6" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="90" y="500" font-size="13" fill="#333">Доля лимитных исполнений: вход (синий) и выход по TP (оранжевый), %</text>
+<line x1="90" y1="700.0" x2="1210" y2="700.0" stroke="#eee"/>
+<text x="80" y="705.0" font-size="11" fill="#666" text-anchor="end">0</text>
+<line x1="90" y1="652.5" x2="1210" y2="652.5" stroke="#eee"/>
+<text x="80" y="657.5" font-size="11" fill="#666" text-anchor="end">25</text>
+<line x1="90" y1="605.0" x2="1210" y2="605.0" stroke="#eee"/>
+<text x="80" y="610.0" font-size="11" fill="#666" text-anchor="end">50</text>
+<line x1="90" y1="557.5" x2="1210" y2="557.5" stroke="#eee"/>
+<text x="80" y="562.5" font-size="11" fill="#666" text-anchor="end">75</text>
+<line x1="90" y1="510.0" x2="1210" y2="510.0" stroke="#eee"/>
+<text x="80" y="515.0" font-size="11" fill="#666" text-anchor="end">100</text>
+<polyline points="90.0,603.5 150.6,592.7 193.6,585.4 226.9,582.5 254.2,579.1 297.1,571.9 330.5,569.0 391.1,557.5 434.1,556.1 494.6,551.7 555.2,543.1 598.2,541.7 658.8,537.3 701.8,532.9 762.4,531.4 838.7,528.6 942.3,520.0 1106.4,518.6 1210.0,515.8" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="90.0" cy="603.5" r="2.2" fill="#1565c0"/>
+<circle cx="150.6" cy="592.7" r="2.2" fill="#1565c0"/>
+<circle cx="193.6" cy="585.4" r="2.2" fill="#1565c0"/>
+<circle cx="226.9" cy="582.5" r="2.2" fill="#1565c0"/>
+<circle cx="254.2" cy="579.1" r="2.2" fill="#1565c0"/>
+<circle cx="297.1" cy="571.9" r="2.2" fill="#1565c0"/>
+<circle cx="330.5" cy="569.0" r="2.2" fill="#1565c0"/>
+<circle cx="391.1" cy="557.5" r="2.2" fill="#1565c0"/>
+<circle cx="434.1" cy="556.1" r="2.2" fill="#1565c0"/>
+<circle cx="494.6" cy="551.7" r="2.2" fill="#1565c0"/>
+<circle cx="555.2" cy="543.1" r="2.2" fill="#1565c0"/>
+<circle cx="598.2" cy="541.7" r="2.2" fill="#1565c0"/>
+<circle cx="658.8" cy="537.3" r="2.2" fill="#1565c0"/>
+<circle cx="701.8" cy="532.9" r="2.2" fill="#1565c0"/>
+<circle cx="762.4" cy="531.4" r="2.2" fill="#1565c0"/>
+<circle cx="838.7" cy="528.6" r="2.2" fill="#1565c0"/>
+<circle cx="942.3" cy="520.0" r="2.2" fill="#1565c0"/>
+<circle cx="1106.4" cy="518.6" r="2.2" fill="#1565c0"/>
+<circle cx="1210.0" cy="515.8" r="2.2" fill="#1565c0"/>
+<polyline points="90.0,549.0 150.6,534.4 193.6,544.1 226.9,534.4 254.2,539.2 297.1,539.2 330.5,539.2 391.1,530.5 434.1,535.0 494.6,530.5 555.2,530.5 598.2,530.5 658.8,525.0 701.8,525.0 762.4,525.0 838.7,525.0 942.3,524.6 1106.4,519.7 1210.0,519.7" fill="none" stroke="#ef6c00" stroke-width="2"/>
+<circle cx="90.0" cy="549.0" r="2.2" fill="#ef6c00"/>
+<circle cx="150.6" cy="534.4" r="2.2" fill="#ef6c00"/>
+<circle cx="193.6" cy="544.1" r="2.2" fill="#ef6c00"/>
+<circle cx="226.9" cy="534.4" r="2.2" fill="#ef6c00"/>
+<circle cx="254.2" cy="539.2" r="2.2" fill="#ef6c00"/>
+<circle cx="297.1" cy="539.2" r="2.2" fill="#ef6c00"/>
+<circle cx="330.5" cy="539.2" r="2.2" fill="#ef6c00"/>
+<circle cx="391.1" cy="530.5" r="2.2" fill="#ef6c00"/>
+<circle cx="434.1" cy="535.0" r="2.2" fill="#ef6c00"/>
+<circle cx="494.6" cy="530.5" r="2.2" fill="#ef6c00"/>
+<circle cx="555.2" cy="530.5" r="2.2" fill="#ef6c00"/>
+<circle cx="598.2" cy="530.5" r="2.2" fill="#ef6c00"/>
+<circle cx="658.8" cy="525.0" r="2.2" fill="#ef6c00"/>
+<circle cx="701.8" cy="525.0" r="2.2" fill="#ef6c00"/>
+<circle cx="762.4" cy="525.0" r="2.2" fill="#ef6c00"/>
+<circle cx="838.7" cy="525.0" r="2.2" fill="#ef6c00"/>
+<circle cx="942.3" cy="524.6" r="2.2" fill="#ef6c00"/>
+<circle cx="1106.4" cy="519.7" r="2.2" fill="#ef6c00"/>
+<circle cx="1210.0" cy="519.7" r="2.2" fill="#ef6c00"/>
+<line x1="90.0" y1="120" x2="90.0" y2="700" stroke="#f0f0f0"/>
+<text x="90.0" y="722" font-size="11" fill="#555" text-anchor="middle">2 c</text>
+<line x1="226.9" y1="120" x2="226.9" y2="700" stroke="#f0f0f0"/>
+<text x="226.9" y="722" font-size="11" fill="#555" text-anchor="middle">5 c</text>
+<line x1="330.5" y1="120" x2="330.5" y2="700" stroke="#f0f0f0"/>
+<text x="330.5" y="722" font-size="11" fill="#555" text-anchor="middle">10 c</text>
+<line x1="494.6" y1="120" x2="494.6" y2="700" stroke="#f0f0f0"/>
+<text x="494.6" y="722" font-size="11" fill="#555" text-anchor="middle">30 c</text>
+<line x1="598.2" y1="120" x2="598.2" y2="700" stroke="#f0f0f0"/>
+<text x="598.2" y="722" font-size="11" fill="#555" text-anchor="middle">60 c</text>
+<line x1="838.7" y1="120" x2="838.7" y2="700" stroke="#f0f0f0"/>
+<text x="838.7" y="722" font-size="11" fill="#555" text-anchor="middle">300 c</text>
+<line x1="1210.0" y1="120" x2="1210.0" y2="700" stroke="#f0f0f0"/>
+<text x="1210.0" y="722" font-size="11" fill="#555" text-anchor="middle">3600 c</text>
+<text x="650.0" y="762" font-size="12" fill="#555" text-anchor="middle">время ожидания лимитного ордера, секунды (лог. шкала)</text>
+</svg>

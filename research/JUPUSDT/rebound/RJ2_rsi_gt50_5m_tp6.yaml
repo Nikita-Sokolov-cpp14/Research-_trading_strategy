@@ -3,6 +3,14 @@
 # OOS 13 rebound-окон: +38.02% (74 сделки), PF 1.63, DD 13.25%, серия 12, 7/13 окон,
 # 2026 +17.27, без топ-3 +20.98, худшее окно -2.88. Win rate 24%, холд 4.8 ч.
 # Прибыль чуть концентрирована по окнам (окно 2025-10-27 дало +19.5 из +38.0).
+# RSI(14) > 50 на 5m. Справочная секция entry_filter ниже; optimize() её НЕ читает.
+# Считается из 1s-данных окна в tools/validate_rsi_generic.py / tools/tp_sweep.py.
+entry_filter:
+  type: rsi
+  period: 14
+  timeframe: 5m
+  comparison: ">"
+  threshold: 50
 params:
   interval_sec:
   - 60

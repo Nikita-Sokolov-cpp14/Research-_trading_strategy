@@ -1,0 +1,2 @@
+trades,net_pp,pf,max_drawdown_pp,dd_peak_ts,dd_trough_ts,dd_year,max_consecutive_losses,avg_loss_streak,median_loss_streak,win_rate_pct,avg_hold_h,share_any_pct,mean_open,max_open,max_weighted_exposure,share_by_count_pct
+1804,565.22,1.451,51.3,2025-12-09 16:56:05+00:00,2026-01-25 03:30:47+00:00,2026,28,4.17,3.0,25.94,7.54,55.07,0.749,5,4.0,"{0: 44.93, 1: 38.85, 2: 12.93, 3: 2.97, 4: 0.29, 5: 0.02}"

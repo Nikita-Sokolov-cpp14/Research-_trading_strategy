@@ -1,0 +1,64 @@
+{
+  "period": {
+    "start": "2024-10-31 00:00:00+00:00",
+    "end": "2026-11-26 23:59:00+00:00"
+  },
+  "variants": {
+    "market": {
+      "trades": 1804,
+      "net_pp": 565.22,
+      "pf": 1.451,
+      "max_drawdown_pp": 51.3,
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.17,
+      "win_rate_pct": 25.94,
+      "share_any_pct": 55.07,
+      "mean_open": 0.749,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "common": {
+      "trades": 1772,
+      "net_pp": 571.23,
+      "pf": 1.482,
+      "max_drawdown_pp": 38.89,
+      "dd_year": 2026,
+      "max_consecutive_losses": 26,
+      "avg_loss_streak": 4.28,
+      "win_rate_pct": 25.17,
+      "share_any_pct": 54.54,
+      "mean_open": 0.726,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "n3": {
+      "trades": 1768,
+      "net_pp": 562.74,
+      "pf": 1.476,
+      "max_drawdown_pp": 39.34,
+      "dd_year": 2026,
+      "max_consecutive_losses": 26,
+      "avg_loss_streak": 4.31,
+      "win_rate_pct": 25.11,
+      "share_any_pct": 54.4,
+      "mean_open": 0.723,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "n2": {
+      "trades": 1773,
+      "net_pp": 564.48,
+      "pf": 1.476,
+      "max_drawdown_pp": 38.89,
+      "dd_year": 2026,
+      "max_consecutive_losses": 26,
+      "avg_loss_streak": 4.33,
+      "win_rate_pct": 24.99,
+      "share_any_pct": 54.35,
+      "mean_open": 0.723,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "1000PEPEUSDT": {
+    "linear": {
+      "tickSize": "0.0000010",
+      "minPrice": "0.0000010"
+    }
+  },
+  "BTCUSDT": {
+    "linear": {
+      "tickSize": "0.10",
+      "minPrice": "0.10"
+    },
+    "spot": {
+      "tickSize": "0.1",
+      "minPrice": null
+    }
+  },
+  "DOGEUSDT": {
+    "linear": {
+      "tickSize": "0.00001",
+      "minPrice": "0.00001"
+    },
+    "spot": {
+      "tickSize": "0.00001",
+      "minPrice": null
+    }
+  },
+  "ETHUSDT": {
+    "linear": {
+      "tickSize": "0.01",
+      "minPrice": "0.01"
+    },
+    "spot": {
+      "tickSize": "0.01",
+      "minPrice": null
+    }
+  },
+  "MNTUSDT": {
+    "linear": {
+      "tickSize": "0.00010",
+      "minPrice": "0.00010"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "OPUSDT": {
+    "linear": {
+      "tickSize": "0.00001",
+      "minPrice": "0.00001"
+    },
+    "spot": {
+      "tickSize": "0.00001",
+      "minPrice": null
+    }
+  },
+  "BCHUSDT": {
+    "linear": {
+      "tickSize": "0.01",
+      "minPrice": "0.01"
+    },
+    "spot": {
+      "tickSize": "0.01",
+      "minPrice": null
+    }
+  },
+  "ZROUSDT": {
+    "linear": {
+      "tickSize": "0.0001",
+      "minPrice": "0.0001"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "XRPUSDT": {
+    "linear": {
+      "tickSize": "0.0001",
+      "minPrice": "0.0001"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "JUPUSDT": {
+    "linear": {
+      "tickSize": "0.00010",
+      "minPrice": "0.00010"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "ADAUSDT": {
+    "linear": {
+      "tickSize": "0.0001",
+      "minPrice": "0.0001"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "DOTUSDT": {
+    "linear": {
+      "tickSize": "0.0001",
+      "minPrice": "0.0001"
+    },
+    "spot": {
+      "tickSize": "0.0001",
+      "minPrice": null
+    }
+  },
+  "NEARUSDT": {
+    "linear": {
+      "tickSize": "0.0010",
+      "minPrice": "0.0010"
+    },
+    "spot": {
+      "tickSize": "0.001",
+      "minPrice": null
+    }
+  }
+}

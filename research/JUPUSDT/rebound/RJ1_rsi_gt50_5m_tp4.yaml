@@ -2,7 +2,14 @@
 # Окно отбора (2026-04-03..05-09): in-sample +1.75% (25 сделок, PF 1.09, серия 5).
 # OOS 13 rebound-окон: +19.21% (82 сделки), PF 1.30, DD 10.36%, серия 8, 6/13 окон,
 # 2026 +12.63, без топ-3 +8.17, худшее окно -4.88. Win rate 28%, холд 3.5 ч.
-# RSI считается из 1s-данных окна (tools/validate_rsi_generic.py); optimize() entry_filter игнорирует.
+# RSI(14) > 50 на 5m. Справочная секция entry_filter ниже; optimize() её НЕ читает.
+# Считается из 1s-данных окна в tools/validate_rsi_generic.py / tools/tp_sweep.py.
+entry_filter:
+  type: rsi
+  period: 14
+  timeframe: 5m
+  comparison: ">"
+  threshold: 50
 params:
   interval_sec:
   - 60

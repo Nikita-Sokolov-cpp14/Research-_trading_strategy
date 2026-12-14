@@ -1,0 +1,81 @@
+{
+  "period": {
+    "start": "2024-10-31 00:00:00+00:00",
+    "end": "2026-11-26 23:59:00+00:00"
+  },
+  "n5_literal": [
+    "BCHUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "ETHUSDT",
+    "NEARUSDT"
+  ],
+  "n5_improve": [
+    "ADAUSDT",
+    "BCHUSDT",
+    "BTCUSDT",
+    "DOGEUSDT",
+    "DOTUSDT",
+    "ETHUSDT",
+    "NEARUSDT",
+    "OPUSDT"
+  ],
+  "variants": {
+    "market": {
+      "trades": 1804,
+      "net_pp": 565.22,
+      "pf": 1.451,
+      "max_drawdown_pp": 51.3,
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.17,
+      "win_rate_pct": 25.94,
+      "share_any_pct": 55.07,
+      "mean_open": 0.749,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "common": {
+      "trades": 1772,
+      "net_pp": 571.23,
+      "pf": 1.482,
+      "max_drawdown_pp": 38.89,
+      "dd_year": 2026,
+      "max_consecutive_losses": 26,
+      "avg_loss_streak": 4.28,
+      "win_rate_pct": 25.17,
+      "share_any_pct": 54.54,
+      "mean_open": 0.726,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "hybrid": {
+      "trades": 1816,
+      "net_pp": 591.38,
+      "pf": 1.474,
+      "max_drawdown_pp": 46.54,
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.15,
+      "win_rate_pct": 25.88,
+      "share_any_pct": 54.67,
+      "mean_open": 0.738,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    },
+    "improve": {
+      "trades": 1812,
+      "net_pp": 601.36,
+      "pf": 1.488,
+      "max_drawdown_pp": 47.1,
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.22,
+      "win_rate_pct": 25.77,
+      "share_any_pct": 54.56,
+      "mean_open": 0.733,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0
+    }
+  }
+}

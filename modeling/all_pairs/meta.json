@@ -1,0 +1,81 @@
+{
+  "T_wait_sec": 5,
+  "N_ticks": 10,
+  "tick_sizes": {
+    "1000PEPEUSDT": 1e-06,
+    "BTCUSDT": 0.1,
+    "DOGEUSDT": 1e-05,
+    "ETHUSDT": 0.01,
+    "MNTUSDT": 0.0001,
+    "OPUSDT": 1e-05,
+    "BCHUSDT": 0.01,
+    "ZROUSDT": 0.0001,
+    "XRPUSDT": 0.0001,
+    "JUPUSDT": 0.0001,
+    "ADAUSDT": 0.0001,
+    "DOTUSDT": 0.0001,
+    "NEARUSDT": 0.001
+  },
+  "symbols": [
+    "1000PEPEUSDT",
+    "BTCUSDT",
+    "DOGEUSDT",
+    "ETHUSDT",
+    "MNTUSDT",
+    "OPUSDT",
+    "BCHUSDT",
+    "ZROUSDT",
+    "XRPUSDT",
+    "JUPUSDT",
+    "ADAUSDT",
+    "DOTUSDT",
+    "NEARUSDT"
+  ],
+  "configs": {
+    "1000PEPEUSDT": [
+      "PEPE_F1"
+    ],
+    "BTCUSDT": [
+      "BTC_F1t3",
+      "BTC_S1"
+    ],
+    "DOGEUSDT": [
+      "DOGE_R1",
+      "DOGE_S1"
+    ],
+    "ETHUSDT": [
+      "ETH_V5"
+    ],
+    "MNTUSDT": [
+      "MNT_FL1",
+      "MNT_RB3"
+    ],
+    "OPUSDT": [
+      "OP_FS1",
+      "OP_RS1"
+    ],
+    "BCHUSDT": [
+      "BCH_FB1"
+    ],
+    "ZROUSDT": [
+      "ZRO_ZL2",
+      "ZRO_ZS1"
+    ],
+    "XRPUSDT": [
+      "XRP_XC4"
+    ],
+    "JUPUSDT": [
+      "JUP_RJ2",
+      "JUP_SC2"
+    ],
+    "ADAUSDT": [
+      "ADA_AD1"
+    ],
+    "DOTUSDT": [
+      "DOT_DL1"
+    ],
+    "NEARUSDT": [
+      "NEAR_NL1"
+    ]
+  }
+}
