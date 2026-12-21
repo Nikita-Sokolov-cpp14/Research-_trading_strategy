@@ -1,0 +1,9 @@
+symbol,config,regime,direction,filter,tf,threshold,scope,n,tp,sl,timeout,win,net,dd,max_losses
+1000PEPEUSDT,PEPE_F1,flat,-1,baseline,,,hist,34,9,24,1,10,25.75,6.42,6
+1000PEPEUSDT,PEPE_F1,flat,-1,baseline,,,hist_2024,3,0,3,0,0,-3.21,3.21,3
+1000PEPEUSDT,PEPE_F1,flat,-1,baseline,,,hist_2025,25,6,18,1,7,15.13,6.11,5
+1000PEPEUSDT,PEPE_F1,flat,-1,baseline,,,hist_2026,6,3,3,0,3,13.83,2.14,2
+1000PEPEUSDT,PEPE_F1,flat,-1,4h_rsi_gt_65,4h,65,hist,30,8,21,1,9,23.28,6.11,5
+1000PEPEUSDT,PEPE_F1,flat,-1,4h_rsi_gt_65,4h,65,hist_2024,2,0,2,0,0,-2.14,2.14,2
+1000PEPEUSDT,PEPE_F1,flat,-1,4h_rsi_gt_65,4h,65,hist_2025,23,5,17,1,6,10.52,6.11,5
+1000PEPEUSDT,PEPE_F1,flat,-1,4h_rsi_gt_65,4h,65,hist_2026,5,3,2,0,3,14.9,1.07,1

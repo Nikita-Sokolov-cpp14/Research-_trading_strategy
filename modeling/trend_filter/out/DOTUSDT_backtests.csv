@@ -1,0 +1,17 @@
+symbol,config,regime,direction,filter,tf,threshold,scope,n,tp,sl,timeout,win,net,dd,max_losses
+DOTUSDT,DOT_DL1,long,1,baseline,,,hist,64,15,49,0,15,32.77,13.58,11
+DOTUSDT,DOT_DL1,long,1,baseline,,,hist_2024,45,9,36,0,9,12.6,13.58,11
+DOTUSDT,DOT_DL1,long,1,baseline,,,hist_2025,7,2,5,0,2,6.01,5.35,5
+DOTUSDT,DOT_DL1,long,1,baseline,,,hist_2026,12,4,8,0,4,14.16,6.42,6
+DOTUSDT,DOT_DL1,long,1,5m_rsi_lt_30,5m,30,hist,57,15,42,0,15,40.26,12.51,10
+DOTUSDT,DOT_DL1,long,1,5m_rsi_lt_30,5m,30,hist_2024,38,9,29,0,9,20.09,12.51,10
+DOTUSDT,DOT_DL1,long,1,5m_rsi_lt_30,5m,30,hist_2025,7,2,5,0,2,6.01,5.35,5
+DOTUSDT,DOT_DL1,long,1,5m_rsi_lt_30,5m,30,hist_2026,12,4,8,0,4,14.16,6.42,6
+DOTUSDT,DOT_DL1,long,1,1d_rsi_lt_40,1d,40,hist,50,13,37,0,13,34.25,6.42,6
+DOTUSDT,DOT_DL1,long,1,1d_rsi_lt_40,1d,40,hist_2024,31,7,24,0,7,14.08,6.42,6
+DOTUSDT,DOT_DL1,long,1,1d_rsi_lt_40,1d,40,hist_2025,7,2,5,0,2,6.01,5.35,5
+DOTUSDT,DOT_DL1,long,1,1d_rsi_lt_40,1d,40,hist_2026,12,4,8,0,4,14.16,6.42,6
+DOTUSDT,DOT_DL1,long,1,4h_rsi_lt_35,4h,35,hist,33,8,25,0,8,18.69,6.42,6
+DOTUSDT,DOT_DL1,long,1,4h_rsi_lt_35,4h,35,hist_2024,16,3,13,0,3,3.13,4.28,4
+DOTUSDT,DOT_DL1,long,1,4h_rsi_lt_35,4h,35,hist_2025,7,2,5,0,2,6.01,5.35,5
+DOTUSDT,DOT_DL1,long,1,4h_rsi_lt_35,4h,35,hist_2026,10,3,7,0,3,9.55,6.42,6

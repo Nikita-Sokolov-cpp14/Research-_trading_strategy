@@ -1,6 +1,11 @@
 {
   "adopted_at": "2026-12-14",
-  "rule": "limit N=5, T=5 for BTC/BCH/ETH/NEAR/DOT; market-only for the other pairs",
+  "updated_at": "2026-12-21",
+  "period": {
+    "start": "2024-10-31 00:00:00+00:00",
+    "end": "2026-12-19 23:59:00+00:00"
+  },
+  "rule": "limit N=5, T=5 for BTC/BCH/ETH/NEAR/DOT; market-only for the other pairs; extra RSI14 trend filters for 5 configs",
   "fees_bps": {
     "market_per_side": 16.0,
     "limit_per_side": 6.4
@@ -8,6 +13,43 @@
   "params": {
     "N": 5,
     "T_sec": 5
+  },
+  "filters": {
+    "DOGE_S1": {
+      "symbol": "DOGEUSDT",
+      "direction": "short",
+      "rsi_timeframe_ms": 14400000,
+      "comparison": ">",
+      "threshold": 70
+    },
+    "JUP_SC2": {
+      "symbol": "JUPUSDT",
+      "direction": "long",
+      "rsi_timeframe_ms": 3600000,
+      "comparison": "<",
+      "threshold": 40
+    },
+    "MNT_FL1": {
+      "symbol": "MNTUSDT",
+      "direction": "long",
+      "rsi_timeframe_ms": 86400000,
+      "comparison": "<",
+      "threshold": 40
+    },
+    "XRP_XC4": {
+      "symbol": "XRPUSDT",
+      "direction": "short",
+      "rsi_timeframe_ms": 28800000,
+      "comparison": ">",
+      "threshold": 70
+    },
+    "BTC_F1t3": {
+      "symbol": "BTCUSDT",
+      "direction": "long",
+      "rsi_timeframe_ms": 1800000,
+      "comparison": "<",
+      "threshold": 35
+    }
   },
   "pairs": {
     "1000PEPEUSDT": {
@@ -61,15 +103,39 @@
     }
   },
   "expected": {
-    "trades": 1816,
-    "net_pp": 591.38,
-    "pf": 1.474,
+    "trades": 1731,
+    "net_pp": 689.96,
+    "pf": 1.583,
+    "max_drawdown_pp": 38.11,
+    "dd_peak_ts": "2024-12-18 20:03:24+00:00",
+    "dd_trough_ts": "2024-12-30 11:02:24+00:00",
+    "dd_year": 2024,
+    "max_consecutive_losses": 24,
+    "avg_loss_streak": 3.95,
+    "win_rate_pct": 27.21,
+    "share_any_pct": 52.28,
+    "mean_open": 0.704,
+    "max_open": 5,
+    "max_weighted_exposure": 4.0
+  },
+  "baseline_unfiltered_expected": {
+    "trades": 1838,
+    "net_pp": 588.53,
+    "pf": 1.465,
     "max_drawdown_pp": 46.54,
+    "dd_year": 2026,
     "max_consecutive_losses": 28,
-    "avg_loss_streak": 4.15,
-    "win_rate_pct": 25.88,
-    "share_any_pct": 54.67,
-    "mean_open": 0.738,
-    "max_open": 5
+    "avg_loss_streak": 4.16,
+    "win_rate_pct": 25.73,
+    "share_any_pct": 53.75,
+    "mean_open": 0.725,
+    "max_open": 5,
+    "max_weighted_exposure": 4.0
+  },
+  "delta_vs_unfiltered_fresh": {
+    "delta_net_pp": 101.43,
+    "delta_dd_pp": -8.43,
+    "delta_max_losses": -4,
+    "delta_trades": -107
   }
 }

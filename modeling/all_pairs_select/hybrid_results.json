@@ -1,81 +1,382 @@
 {
+  "updated_at": "2026-12-21",
   "period": {
     "start": "2024-10-31 00:00:00+00:00",
-    "end": "2026-11-26 23:59:00+00:00"
+    "end": "2026-12-19 23:59:00+00:00",
+    "note": "fresh data through 2026-12-19 23:59 UTC"
   },
-  "n5_literal": [
-    "BCHUSDT",
-    "BTCUSDT",
-    "DOTUSDT",
-    "ETHUSDT",
-    "NEARUSDT"
-  ],
-  "n5_improve": [
-    "ADAUSDT",
-    "BCHUSDT",
-    "BTCUSDT",
-    "DOGEUSDT",
-    "DOTUSDT",
-    "ETHUSDT",
-    "NEARUSDT",
-    "OPUSDT"
-  ],
-  "variants": {
-    "market": {
-      "trades": 1804,
-      "net_pp": 565.22,
-      "pf": 1.451,
-      "max_drawdown_pp": 51.3,
-      "dd_year": 2026,
-      "max_consecutive_losses": 28,
-      "avg_loss_streak": 4.17,
-      "win_rate_pct": 25.94,
-      "share_any_pct": 55.07,
-      "mean_open": 0.749,
-      "max_open": 5,
-      "max_weighted_exposure": 4.0
+  "fees_bps": {
+    "market_per_side": 16.0,
+    "limit_per_side": 6.4
+  },
+  "execution": {
+    "limit_pairs": [
+      "BCHUSDT",
+      "BTCUSDT",
+      "DOTUSDT",
+      "ETHUSDT",
+      "NEARUSDT"
+    ],
+    "N_ticks": 5,
+    "T_sec": 5,
+    "market_pairs": [
+      "1000PEPEUSDT",
+      "ADAUSDT",
+      "DOGEUSDT",
+      "JUPUSDT",
+      "MNTUSDT",
+      "OPUSDT",
+      "XRPUSDT",
+      "ZROUSDT"
+    ]
+  },
+  "filters": {
+    "DOGE_S1": {
+      "direction": "short",
+      "rsi_tf": "4h",
+      "condition": "> 70"
     },
-    "common": {
-      "trades": 1772,
-      "net_pp": 571.23,
-      "pf": 1.482,
-      "max_drawdown_pp": 38.89,
-      "dd_year": 2026,
-      "max_consecutive_losses": 26,
-      "avg_loss_streak": 4.28,
-      "win_rate_pct": 25.17,
-      "share_any_pct": 54.54,
-      "mean_open": 0.726,
-      "max_open": 5,
-      "max_weighted_exposure": 4.0
+    "JUP_SC2": {
+      "direction": "long",
+      "rsi_tf": "1h",
+      "condition": "< 40"
     },
-    "hybrid": {
-      "trades": 1816,
-      "net_pp": 591.38,
-      "pf": 1.474,
-      "max_drawdown_pp": 46.54,
-      "dd_year": 2026,
-      "max_consecutive_losses": 28,
-      "avg_loss_streak": 4.15,
-      "win_rate_pct": 25.88,
-      "share_any_pct": 54.67,
-      "mean_open": 0.738,
-      "max_open": 5,
-      "max_weighted_exposure": 4.0
+    "MNT_FL1": {
+      "direction": "long",
+      "rsi_tf": "1d",
+      "condition": "< 40"
     },
-    "improve": {
-      "trades": 1812,
-      "net_pp": 601.36,
-      "pf": 1.488,
-      "max_drawdown_pp": 47.1,
-      "dd_year": 2026,
-      "max_consecutive_losses": 28,
-      "avg_loss_streak": 4.22,
-      "win_rate_pct": 25.77,
-      "share_any_pct": 54.56,
-      "mean_open": 0.733,
-      "max_open": 5,
-      "max_weighted_exposure": 4.0
+    "XRP_XC4": {
+      "direction": "short",
+      "rsi_tf": "8h",
+      "condition": "> 70"
+    },
+    "BTC_F1t3": {
+      "direction": "long",
+      "rsi_tf": "30m",
+      "condition": "< 35"
     }
+  },
+  "variants": {
+    "current_live": {
+      "trades": 1731,
+      "net_pp": 689.96,
+      "pf": 1.583,
+      "max_drawdown_pp": 38.11,
+      "dd_peak_ts": "2024-12-18 20:03:24+00:00",
+      "dd_trough_ts": "2024-12-30 11:02:24+00:00",
+      "dd_year": 2024,
+      "max_consecutive_losses": 24,
+      "avg_loss_streak": 3.95,
+      "median_loss_streak": 3.0,
+      "win_rate_pct": 27.21,
+      "avg_hold_h": 7.61,
+      "share_any_pct": 52.28,
+      "mean_open": 0.704,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0,
+      "share_by_count_pct": {
+        "0": 47.72,
+        "1": 37.14,
+        "2": 12.45,
+        "3": 2.44,
+        "4": 0.23,
+        "5": 0.02
+      },
+      "per_year": {
+        "2024": {
+          "trades": 183,
+          "net_pp": 52.18,
+          "max_dd_pp": 38.11,
+          "max_dd_peak": "2024-12-18 20:03:24+00:00",
+          "max_dd_trough": "2024-12-30 11:02:24+00:00"
+        },
+        "2025": {
+          "trades": 837,
+          "net_pp": 302.59,
+          "max_dd_pp": 24.6,
+          "max_dd_peak": "2025-07-24 06:54:22+00:00",
+          "max_dd_trough": "2025-07-31 16:35:31+00:00"
+        },
+        "2026": {
+          "trades": 711,
+          "net_pp": 335.19,
+          "max_dd_pp": 25.23,
+          "max_dd_peak": "2026-01-01 00:00:00+00:00",
+          "max_dd_trough": "2026-01-24 16:09:50+00:00"
+        }
+      },
+      "drawdown_contributors": {
+        "peak": "2024-12-18 20:03:24+00:00",
+        "trough": "2024-12-30 11:02:24+00:00",
+        "by_symbol": {
+          "ZROUSDT": -12.28,
+          "BCHUSDT": -8.56,
+          "DOTUSDT": -4.21,
+          "NEARUSDT": -3.31,
+          "MNTUSDT": -3.21,
+          "OPUSDT": -2.74,
+          "1000PEPEUSDT": -2.14,
+          "BTCUSDT": -1.07,
+          "ADAUSDT": -0.53,
+          "XRPUSDT": -0.05
+        },
+        "by_config": {
+          "ZRO_ZL2": -12.28,
+          "BCH_FB1": -8.56,
+          "DOT_DL1": -4.21,
+          "NEAR_NL1": -3.31,
+          "MNT_FL1": -3.21,
+          "OP_FS1": -2.74,
+          "PEPE_F1": -2.14,
+          "BTC_F1t3": -1.07,
+          "ADA_AD1": -0.53,
+          "XRP_XC4": -0.05
+        }
+      }
+    },
+    "baseline_policy": {
+      "trades": 1838,
+      "net_pp": 588.53,
+      "pf": 1.465,
+      "max_drawdown_pp": 46.54,
+      "dd_peak_ts": "2025-12-09 16:56:05+00:00",
+      "dd_trough_ts": "2026-01-24 16:09:50+00:00",
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.16,
+      "median_loss_streak": 3.0,
+      "win_rate_pct": 25.73,
+      "avg_hold_h": 7.38,
+      "share_any_pct": 53.75,
+      "mean_open": 0.725,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0,
+      "share_by_count_pct": {
+        "0": 46.25,
+        "1": 38.18,
+        "2": 12.66,
+        "3": 2.64,
+        "4": 0.25,
+        "5": 0.02
+      },
+      "per_year": {
+        "2024": {
+          "trades": 187,
+          "net_pp": 47.99,
+          "max_dd_pp": 39.09,
+          "max_dd_peak": "2024-12-18 20:03:24+00:00",
+          "max_dd_trough": "2024-12-30 11:02:24+00:00"
+        },
+        "2025": {
+          "trades": 908,
+          "net_pp": 238.73,
+          "max_dd_pp": 24.6,
+          "max_dd_peak": "2025-07-24 06:54:22+00:00",
+          "max_dd_trough": "2025-07-31 16:35:31+00:00"
+        },
+        "2026": {
+          "trades": 743,
+          "net_pp": 301.81,
+          "max_dd_pp": 36.9,
+          "max_dd_peak": "2026-01-01 00:00:00+00:00",
+          "max_dd_trough": "2026-01-24 16:09:50+00:00"
+        }
+      },
+      "drawdown_contributors": {
+        "peak": "2025-12-09 16:56:05+00:00",
+        "trough": "2026-01-24 16:09:50+00:00",
+        "by_symbol": {
+          "DOGEUSDT": -18.64,
+          "OPUSDT": -12.51,
+          "ZROUSDT": -8.25,
+          "JUPUSDT": -7.9,
+          "ETHUSDT": -1.64,
+          "MNTUSDT": -0.94,
+          "NEARUSDT": -0.54,
+          "BCHUSDT": 1.57,
+          "BTCUSDT": 2.32
+        },
+        "by_config": {
+          "DOGE_S1": -18.65,
+          "OP_RS1": -10.37,
+          "ZRO_ZL2": -6.61,
+          "JUP_SC2": -5.02,
+          "JUP_RJ2": -2.88,
+          "OP_FS1": -2.14,
+          "ZRO_ZS1": -1.64,
+          "ETH_V5": -1.64,
+          "MNT_RB3": -0.94,
+          "NEAR_NL1": -0.54,
+          "DOGE_R1": 0.01,
+          "BCH_FB1": 1.57,
+          "BTC_F1t3": 2.32
+        }
+      }
+    },
+    "market_filtered": {
+      "trades": 1719,
+      "net_pp": 664.61,
+      "pf": 1.559,
+      "max_drawdown_pp": 36.32,
+      "dd_peak_ts": "2025-12-09 16:56:05+00:00",
+      "dd_trough_ts": "2026-01-25 03:30:47+00:00",
+      "dd_year": 2026,
+      "max_consecutive_losses": 22,
+      "avg_loss_streak": 3.97,
+      "median_loss_streak": 3.0,
+      "win_rate_pct": 27.28,
+      "avg_hold_h": 7.77,
+      "share_any_pct": 52.67,
+      "mean_open": 0.715,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0,
+      "share_by_count_pct": {
+        "0": 47.33,
+        "1": 37.19,
+        "2": 12.47,
+        "3": 2.73,
+        "4": 0.25,
+        "5": 0.02
+      },
+      "per_year": {
+        "2024": {
+          "trades": 173,
+          "net_pp": 57.51,
+          "max_dd_pp": 31.67,
+          "max_dd_peak": "2024-12-18 20:03:24+00:00",
+          "max_dd_trough": "2024-12-30 11:02:24+00:00"
+        },
+        "2025": {
+          "trades": 829,
+          "net_pp": 286.1,
+          "max_dd_pp": 24.98,
+          "max_dd_peak": "2025-07-24 06:54:22+00:00",
+          "max_dd_trough": "2025-07-31 16:35:31+00:00"
+        },
+        "2026": {
+          "trades": 717,
+          "net_pp": 321.0,
+          "max_dd_pp": 29.89,
+          "max_dd_peak": "2026-01-01 00:00:00+00:00",
+          "max_dd_trough": "2026-01-25 03:30:47+00:00"
+        }
+      },
+      "drawdown_contributors": {
+        "peak": "2025-12-09 16:56:05+00:00",
+        "trough": "2026-01-25 03:30:47+00:00",
+        "by_symbol": {
+          "OPUSDT": -12.51,
+          "ZROUSDT": -8.25,
+          "DOGEUSDT": -7.94,
+          "JUPUSDT": -4.69,
+          "BCHUSDT": -1.74,
+          "ETHUSDT": -1.64,
+          "MNTUSDT": -0.94,
+          "NEARUSDT": -0.54,
+          "BTCUSDT": 1.94
+        },
+        "by_config": {
+          "OP_RS1": -10.37,
+          "DOGE_S1": -7.95,
+          "ZRO_ZL2": -6.61,
+          "JUP_RJ2": -2.88,
+          "OP_FS1": -2.14,
+          "JUP_SC2": -1.81,
+          "BCH_FB1": -1.74,
+          "ETH_V5": -1.64,
+          "ZRO_ZS1": -1.64,
+          "MNT_RB3": -0.94,
+          "NEAR_NL1": -0.54,
+          "DOGE_R1": 0.01,
+          "BTC_F1t3": 1.94
+        }
+      }
+    },
+    "market_baseline": {
+      "trades": 1826,
+      "net_pp": 562.27,
+      "pf": 1.443,
+      "max_drawdown_pp": 51.3,
+      "dd_peak_ts": "2025-12-09 16:56:05+00:00",
+      "dd_trough_ts": "2026-01-25 03:30:47+00:00",
+      "dd_year": 2026,
+      "max_consecutive_losses": 28,
+      "avg_loss_streak": 4.18,
+      "median_loss_streak": 3.0,
+      "win_rate_pct": 25.79,
+      "avg_hold_h": 7.54,
+      "share_any_pct": 54.14,
+      "mean_open": 0.736,
+      "max_open": 5,
+      "max_weighted_exposure": 4.0,
+      "share_by_count_pct": {
+        "0": 45.86,
+        "1": 38.23,
+        "2": 12.67,
+        "3": 2.93,
+        "4": 0.28,
+        "5": 0.02
+      },
+      "per_year": {
+        "2024": {
+          "trades": 177,
+          "net_pp": 53.23,
+          "max_dd_pp": 32.74,
+          "max_dd_peak": "2024-12-18 20:03:24+00:00",
+          "max_dd_trough": "2024-12-30 11:02:24+00:00"
+        },
+        "2025": {
+          "trades": 900,
+          "net_pp": 221.39,
+          "max_dd_pp": 24.98,
+          "max_dd_peak": "2025-07-24 06:54:22+00:00",
+          "max_dd_trough": "2025-07-31 16:35:31+00:00"
+        },
+        "2026": {
+          "trades": 749,
+          "net_pp": 287.66,
+          "max_dd_pp": 41.66,
+          "max_dd_peak": "2026-01-01 00:00:00+00:00",
+          "max_dd_trough": "2026-01-25 03:30:47+00:00"
+        }
+      },
+      "drawdown_contributors": {
+        "peak": "2025-12-09 16:56:05+00:00",
+        "trough": "2026-01-25 03:30:47+00:00",
+        "by_symbol": {
+          "DOGEUSDT": -18.64,
+          "OPUSDT": -12.51,
+          "ZROUSDT": -8.25,
+          "JUPUSDT": -7.9,
+          "BCHUSDT": -1.74,
+          "ETHUSDT": -1.64,
+          "MNTUSDT": -0.94,
+          "NEARUSDT": -0.54,
+          "BTCUSDT": 0.87
+        },
+        "by_config": {
+          "DOGE_S1": -18.65,
+          "OP_RS1": -10.37,
+          "ZRO_ZL2": -6.61,
+          "JUP_SC2": -5.02,
+          "JUP_RJ2": -2.88,
+          "OP_FS1": -2.14,
+          "BCH_FB1": -1.74,
+          "ETH_V5": -1.64,
+          "ZRO_ZS1": -1.64,
+          "MNT_RB3": -0.94,
+          "NEAR_NL1": -0.54,
+          "DOGE_R1": 0.01,
+          "BTC_F1t3": 0.87
+        }
+      }
+    }
+  },
+  "live_vs_baseline": {
+    "delta_net_pp": 101.43,
+    "delta_dd_pp": -8.43,
+    "delta_max_losses": -4,
+    "delta_trades": -107
   }
 }
