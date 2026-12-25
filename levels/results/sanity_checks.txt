@@ -1,0 +1,2 @@
+OK: causality/truncation invariance (1500 событий на первых 4200 барах)
+OK: backtest mechanics (SL за уровнем, conservative tie, клиппинг периода)

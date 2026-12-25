@@ -1,0 +1,1 @@
+OK: causality/truncation invariance (ha=False/True, cut=4000); alternation OK; flips=636; trades=636

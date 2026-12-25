@@ -1,0 +1,58 @@
+{
+  "candidate": {
+    "spec": {
+      "width_pct": 0.01,
+      "pivot_len": 12,
+      "filter": "sb_div_opposite",
+      "buffer_pct": 0.004,
+      "tp_mode": "rr",
+      "tp_value": 5.0,
+      "max_hold_bars": 384
+    },
+    "full_metrics_net16": {
+      "num_trades": 121,
+      "gross_pnl_pct": 63.70486095586447,
+      "net_pnl_pct": 24.984860955864473,
+      "expectancy_pct": 0.20648645418069814,
+      "profit_factor": 1.1654517876681203,
+      "win_rate": 0.371900826446281,
+      "max_drawdown_pct": 28.624045568204085
+    },
+    "net_pct_without_top3_trades": -4.402484880979056,
+    "bootstrap_net16": {
+      "prob_sum_le_0": 0.25745,
+      "q05": -34.481052124163014,
+      "q95": 86.9277828891182
+    }
+  },
+  "walk_forward_gated": {
+    "fee_0.0": {
+      "num_trades": 99,
+      "net_pnl_pct": 19.95373510085306,
+      "bootstrap": {
+        "prob_sum_le_0": 0.23665,
+        "q05": -23.3646854824155,
+        "q95": 65.10571554034706
+      }
+    },
+    "fee_5.5": {
+      "num_trades": 99,
+      "net_pnl_pct": 9.063735100853053,
+      "bootstrap": {
+        "prob_sum_le_0": 0.37795,
+        "q05": -34.2546854824155,
+        "q95": 54.215715540347055
+      }
+    },
+    "fee_16.0": {
+      "num_trades": 99,
+      "net_pnl_pct": -11.726264899146937,
+      "bootstrap": {
+        "prob_sum_le_0": 0.67475,
+        "q05": -55.04468548241549,
+        "q95": 33.425715540347056
+      }
+    }
+  },
+  "notes": "Кандидат выбран post-hoc по OOS-таблице; bootstrap и блоки — диагностика хрупкости, а не подтверждение готовой стратегии."
+}
