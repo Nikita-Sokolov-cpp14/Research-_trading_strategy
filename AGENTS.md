@@ -2,7 +2,7 @@
 
 Python research repo for the PFD (Price-Flow Divergence) signal: 1s Bybit trade
 data -> interval aggregation -> vectorised indicator -> walk-forward grid search
--> event-driven backtest. `PFD_MODEL.md` is the model spec (Russian). The C++
+-> event-driven backtest. `readme.md` is the model spec (Russian). The C++
 live implementation it references (`trading_strategy/...`) is **not** in this
 checkout; `.clang-format` is inherited and there are no C++ sources.
 
@@ -125,5 +125,5 @@ print(optimize('cfg.yaml', '/tmp/slice.csv', '/tmp/pfd_out'))"
   `aggregate_test.csv`, `all_configs_test_metrics.csv`,
   `all_configs_test_summary.csv`, `top10_*.csv`. `top10_configs.csv` is always
   sorted by median test Sharpe, regardless of `objective`.
-- Docstrings/comments in `data/*.py` and all of `PFD_MODEL.md` are Russian;
+- Docstrings/comments in `data/*.py` and all of `readme.md` are Russian;
   keep that language when editing them.

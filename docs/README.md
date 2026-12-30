@@ -16,15 +16,15 @@
 
 | Документ | Что внутри |
 |---|---|
-| [`docs/01-overview.md`](docs/01-overview.md) | Архитектура репозитория, основные сущности и поток данных |
-| [`docs/02-data-pipeline-and-backtest.md`](docs/02-data-pipeline-and-backtest.md) | Данные, PFD-пайплайн, режимы, бэктест, комиссии, market/limit-модель |
-| [`docs/03-live-portfolio.md`](docs/03-live-portfolio.md) | Текущая live-политика, метрики, веса, `extraRsi`, сверка с live |
-| [`docs/04-configs.md`](docs/04-configs.md) | Все 19 конфигов / 13 пар, параметры, фильтры, статусы |
-| [`docs/05-filter-research.md`](docs/05-filter-research.md) | Все исследования фильтров: counter-trend RSI, continuation, medium candle, RSI continuation |
-| [`docs/06-causal-alignment.md`](docs/06-causal-alignment.md) | Причинное выравнивание баров/ТФ и типичные ошибки look-ahead |
-| [`docs/07-reproducibility.md`](docs/07-reproducibility.md) | Окружение, данные, команды запуска и карта результатов |
-| [`docs/08-other-studies.md`](docs/08-other-studies.md) | Уровни BTC 15m, TradingView UT Bot, per-pair исследования |
-| [`docs/09-decisions-and-next-steps.md`](docs/09-decisions-and-next-steps.md) | Журнал решений, ограничения и план дальнейшей работы |
+| [`docs/01-overview.md`](01-overview.md) | Архитектура репозитория, основные сущности и поток данных |
+| [`docs/02-data-pipeline-and-backtest.md`](02-data-pipeline-and-backtest.md) | Данные, PFD-пайплайн, режимы, бэктест, комиссии, market/limit-модель |
+| [`docs/03-live-portfolio.md`](03-live-portfolio.md) | Текущая live-политика, метрики, веса, `extraRsi`, сверка с live |
+| [`docs/04-configs.md`](04-configs.md) | Все 19 конфигов / 13 пар, параметры, фильтры, статусы |
+| [`docs/05-filter-research.md`](05-filter-research.md) | Все исследования фильтров: counter-trend RSI, continuation, medium candle, RSI continuation |
+| [`docs/06-causal-alignment.md`](06-causal-alignment.md) | Причинное выравнивание баров/ТФ и типичные ошибки look-ahead |
+| [`docs/07-reproducibility.md`](07-reproducibility.md) | Окружение, данные, команды запуска и карта результатов |
+| [`docs/08-other-studies.md`](08-other-studies.md) | Уровни BTC 15m, TradingView UT Bot, per-pair исследования |
+| [`docs/09-decisions-and-next-steps.md`](09-decisions-and-next-steps.md) | Журнал решений, ограничения и план дальнейшей работы |
 
 ## Ключевые факты
 
@@ -46,7 +46,7 @@
   привязкой `extraRsi` к старшим ТФ. Причинный аудит показал меньший эффект
   (у DOGE_S1 по net даже небольшой минус, у XRP_XC4 лишь +2.83). Текущий C++
   использует закрытые бары; live-оценку нужно пересчитать. Подробности —
-  [`docs/03-live-portfolio.md`](docs/03-live-portfolio.md).
+  [`docs/03-live-portfolio.md`](03-live-portfolio.md).
 
 ### Главные результаты исследований фильтров
 
@@ -59,16 +59,16 @@
    BCH_FB1, BTC_S1 (проверены в limit N5/T5), DOGE_R1 (малая выборка);
    XRP_XC4 — только кандидат, JUP_RJ2 — не подтверждён. **В live не
    внедрялись.** Пакет интеграции и точная спецификация —
-   [`modeling/continuation_filter/integration/README.md`](modeling/continuation_filter/integration/README.md)
+   [`modeling/continuation_filter/integration/README.md`](../modeling/continuation_filter/integration/README.md)
    (архив/исследование, не руководство к немедленному внедрению).
 3. **Medium-candle фильтр (все 19 конфигов):**
-   [`modeling/continuation_filter/MEDIUM_CANDLE.md`](modeling/continuation_filter/MEDIUM_CANDLE.md).
+   [`modeling/continuation_filter/MEDIUM_CANDLE.md`](../modeling/continuation_filter/MEDIUM_CANDLE.md).
    Лучший сильный кандидат — **OP_RS1**: `2h`, с фитилями, `L=50`,
    band `0.5–1.5`, `N=2` → Δnet **+27.49**, TP 27→26, DD 17.86→13.91.
    Кандидаты среднего уровня: NEAR_NL1 (+17.20), JUP_SC2 (+13.91),
    ADA_AD1 (+12.84), BCH_FB1 (+12.84), ETH_V5 (+10.00). В live не внедрялись.
 4. **RSI в продолжение тренда (JUP/OP/DOGE):**
-   [`modeling/continuation_filter/RSI_CONTINUATION.md`](modeling/continuation_filter/RSI_CONTINUATION.md).
+   [`modeling/continuation_filter/RSI_CONTINUATION.md`](../modeling/continuation_filter/RSI_CONTINUATION.md).
    Не улучшает ситуацию: положительны только 46/211 условий с `cut_n≥3`,
    оба года плюс лишь у 17. Отдельные слабые точки — DOGE_S1 5m<45 (+5.67),
    DOGE_R1 1d>60 (+9.05, теряет 9 TP), OP_RS1 1d<45 (+24.77, но 2026 минус).
@@ -101,9 +101,9 @@
 ├── levels/                     # исследование горизонтальных уровней BTCUSDT 15m
 ├── trading_view/               # разбор TradingView-скриптов и UT Bot
 ├── results/                    # сверки live/research
-├── PFD_MODEL.md                # каноническая модель PFD (RU)
+├── readme.md                   # каноническая модель PFD (RU)
 ├── AGENTS.md                   # краткие правила работы с репозиторием
-└── README.md                   # этот файл
+├── docs/README.md              # обзорный индекс документации проекта
 ```
 
 ## Быстрый запуск
@@ -124,14 +124,14 @@ print(optimize('cfg.yaml', '/tmp/slice.csv', '/tmp/pfd_out'))"
 Данные 1s хранятся вне репозитория:
 `/media/sokolovna/D/crypto_data/research_trading_strategy/data/<SYMBOL>/aggregate_1s.csv`.
 Подробные команды обновления данных, пересборки режимов, запуска фильтров и
-портфельных скриптов — в [`docs/07-reproducibility.md`](docs/07-reproducibility.md).
+портфельных скриптов — в [`docs/07-reproducibility.md`](07-reproducibility.md).
 
 ## Основные правила и ограничения
 
 - Все сигналы и фильтры должны считаться **причинно**: на момент решения
   доступны только бары, закрытые к концу сигнального интервала. Правило и
-  формулы — [`docs/06-causal-alignment.md`](docs/06-causal-alignment.md),
-  полная C++-спецификация — [`modeling/continuation_filter/integration/CPP_SPEC.md`](modeling/continuation_filter/integration/CPP_SPEC.md).
+  формулы — [`docs/06-causal-alignment.md`](06-causal-alignment.md),
+  полная C++-спецификация — [`modeling/continuation_filter/integration/CPP_SPEC.md`](../modeling/continuation_filter/integration/CPP_SPEC.md).
 - Одна позиция на конфиг; сигналы во время открытой позиции игнорируются;
   противоположные сигналы не закрывают сделку.
 - Комиссии по умолчанию: market **16 bps/сторона**, limit **6.4 bps/сторона**.
@@ -143,30 +143,30 @@ print(optimize('cfg.yaml', '/tmp/slice.csv', '/tmp/pfd_out'))"
 
 ## Подробные отчёты по исследованиям
 
-- [`PFD_MODEL.md`](PFD_MODEL.md) — каноническое описание модели PFD.
-- [`modeling/all_pairs_select/POLICY.md`](modeling/all_pairs_select/POLICY.md) —
+- [`readme.md`](../readme.md) — каноническое описание модели PFD.
+- [`modeling/all_pairs_select/POLICY.md`](../modeling/all_pairs_select/POLICY.md) —
   принятая политика limit/market и текущий live-снимок.
-- [`modeling/all_pairs_select/README.md`](modeling/all_pairs_select/README.md) —
+- [`modeling/all_pairs_select/README.md`](../modeling/all_pairs_select/README.md) —
   сравнение политик, OOS, гибрид.
-- [`modeling/all_pairs/README.md`](modeling/all_pairs/README.md) — глобальная
+- [`modeling/all_pairs/README.md`](../modeling/all_pairs/README.md) — глобальная
   проверка limit N=10/T=5 и сплитов.
-- [`modeling/BTCUSDT/README.md`](modeling/BTCUSDT/README.md) — модель
+- [`modeling/BTCUSDT/README.md`](../modeling/BTCUSDT/README.md) — модель
   лимитных ордеров.
-- [`modeling/trend_filter/README.md`](modeling/trend_filter/README.md) —
+- [`modeling/trend_filter/README.md`](../modeling/trend_filter/README.md) —
   контр-трендовый RSI-фильтр по 19 конфигам.
-- [`modeling/continuation_filter/README.md`](modeling/continuation_filter/README.md) —
+- [`modeling/continuation_filter/README.md`](../modeling/continuation_filter/README.md) —
   причинный пересчёт continuation-фильтров.
-- [`modeling/continuation_filter/MEDIUM_CANDLE.md`](modeling/continuation_filter/MEDIUM_CANDLE.md) —
+- [`modeling/continuation_filter/MEDIUM_CANDLE.md`](../modeling/continuation_filter/MEDIUM_CANDLE.md) —
   medium-candle фильтр по всем 19 конфигам.
-- [`modeling/continuation_filter/RSI_CONTINUATION.md`](modeling/continuation_filter/RSI_CONTINUATION.md) —
+- [`modeling/continuation_filter/RSI_CONTINUATION.md`](../modeling/continuation_filter/RSI_CONTINUATION.md) —
   RSI в продолжение тренда.
-- [`modeling/continuation_filter/integration/README.md`](modeling/continuation_filter/integration/README.md) —
+- [`modeling/continuation_filter/integration/README.md`](../modeling/continuation_filter/integration/README.md) —
   пакет C++-интеграции (архив/исследование).
-- [`research/coverage/README.md`](research/coverage/README.md) — портфель и
+- [`research/coverage/README.md`](../research/coverage/README.md) — портфель и
   покрытие 19 конфигов.
-- [`research/PAIRS.md`](research/PAIRS.md) — реестр пар и статусов.
-- [`results/live_reconciliation_2026-12-14_20.md`](results/live_reconciliation_2026-12-14_20.md) —
+- [`research/PAIRS.md`](../research/PAIRS.md) — реестр пар и статусов.
+- [`results/live_reconciliation_2026-12-14_20.md`](../results/live_reconciliation_2026-12-14_20.md) —
   сверка live и research (JUP, 14–20.12.2026).
-- [`levels/README.md`](levels/README.md), [`trading_view/README.md`](trading_view/README.md) —
+- [`levels/README.md`](../levels/README.md), [`trading_view/README.md`](../trading_view/README.md) —
   отдельные исследования.
-- [`AGENTS.md`](AGENTS.md) — краткая техническая памятка по репозиторию.
+- [`AGENTS.md`](../AGENTS.md) — краткая техническая памятка по репозиторию.

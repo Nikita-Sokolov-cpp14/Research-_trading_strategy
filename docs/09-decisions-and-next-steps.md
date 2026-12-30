@@ -9,7 +9,7 @@
 | 25.12.2026 | Continuation-фильтры в live **не внедрять** в текущем виде; папка `integration/` — исследовательский архив. Продолжить исследование фильтров отдельно. | `modeling/continuation_filter/README.md` |
 | 25.12.2026 | Причинный аудит выявил look-ahead в старом маппинге старших ТФ; все continuation/medium-candle/RSI-исследования пересчитаны с правилом `D/q`. Live `.ini` не менялись. | `docs/06-causal-alignment.md` |
 | 25–30.12.2026 | Проверены medium-candle и RSI-continuation по всем/выбранным конфигам; в live ничего не добавлено. | `modeling/continuation_filter/MEDIUM_CANDLE.md`, `RSI_CONTINUATION.md` |
-| 30.12.2026 | Добавлена документация проекта: корневой `README.md` + `docs/`. | этот файл и `docs/` |
+| 30.12.2026 | Добавлена документация проекта: `docs/README.md` + `docs/01…09`; каноническая спецификация PFD переименована в `readme.md`. | этот файл и `docs/` |
 
 ## 9.2. Текущие статусы
 

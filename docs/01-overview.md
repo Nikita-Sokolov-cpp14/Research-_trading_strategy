@@ -64,7 +64,7 @@
 | `levels/` | Отдельное исследование горизонтальных уровней BTCUSDT 15m |
 | `trading_view/` | Разбор TradingView-скриптов, UT Bot/JohnScript, проверки на Python |
 | `results/` | Сверки live vs research |
-| `PFD_MODEL.md` | Каноническая спецификация PFD (RU) |
+| `readme.md` | Каноническая спецификация PFD (RU) |
 | `AGENTS.md` | Краткая памятка по репозиторию, данным и подводным камням |
 
 ## Основные понятия
