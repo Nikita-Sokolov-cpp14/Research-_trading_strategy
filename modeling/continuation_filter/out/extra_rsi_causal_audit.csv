@@ -1,0 +1,16 @@
+symbol,config,variant,signals,n,tp,sl,timeout,net,dd,max_losses,limit_n,limit_tp,limit_sl,limit_timeout,limit_net,limit_dd,limit_max_losses
+BTCUSDT,BTC_F1t3,no_extra,4000,75,18,45,12,11.43,12.84,12,74.0,0.0,44.0,12.0,18.22,12.17,12.0
+BTCUSDT,BTC_F1t3,old_extra,3716,61,18,32,11,25.61,6.42,6,60.0,0.0,31.0,11.0,31.5,6.13,6.0
+BTCUSDT,BTC_F1t3,causal_extra,3713,64,17,36,11,19.15,9.63,9,63.0,0.0,35.0,11.0,25.06,9.15,9.0
+DOGEUSDT,DOGE_S1,no_extra,6165,187,18,142,27,57.94,25.57,22,,,,,,,
+DOGEUSDT,DOGE_S1,old_extra,5830,166,18,121,27,80.41,19.26,18,,,,,,,
+DOGEUSDT,DOGE_S1,causal_extra,5894,174,16,131,27,54.35,19.26,18,,,,,,,
+JUPUSDT,JUP_SC2,no_extra,1485,117,23,93,1,30.92,14.98,14,,,,,,,
+JUPUSDT,JUP_SC2,old_extra,1211,84,22,62,0,58.62,8.56,8,,,,,,,
+JUPUSDT,JUP_SC2,causal_extra,1175,91,20,71,0,37.63,13.58,11,,,,,,,
+MNTUSDT,MNT_FL1,no_extra,2169,115,35,79,1,8.43,14.19,10,,,,,,,
+MNTUSDT,MNT_FL1,old_extra,1758,94,34,59,1,27.15,10.98,10,,,,,,,
+MNTUSDT,MNT_FL1,causal_extra,1789,97,32,64,1,16.44,12.05,10,,,,,,,
+XRPUSDT,XRP_XC4,no_extra,14897,132,16,100,16,59.06,19.25,11,,,,,,,
+XRPUSDT,XRP_XC4,old_extra,14360,114,16,82,16,78.32,19.25,11,,,,,,,
+XRPUSDT,XRP_XC4,causal_extra,14148,113,14,83,16,61.89,19.25,11,,,,,,,
