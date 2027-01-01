@@ -39,6 +39,9 @@ research_on_data/pfd_optimizer/output/
 __pycache__/
 data/BNBUSDT/
 
+# Локальные заметки и описания задач (не коммитим)
+remarks/
+
 # Производные файлы исследования
 research/*/out/
 

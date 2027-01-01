@@ -107,6 +107,9 @@
 
 Подробный разбор: [`results/live_reconciliation_2026-12-14_20.md`](../results/live_reconciliation_2026-12-14_20.md).
 
+Сверка новой live-версии (старт 22.12.2026) на данных до 30.12.2026:
+[`results/live_reconciliation_2026-12-22_30.md`](../results/live_reconciliation_2026-12-22_30.md).
+
 Коротко:
 - Проверка JUP SC2: live 5 сделок в окне 14.12 20:00 UTC — 20.12 20:59 UTC;
   PFD-сигнал research совпал с live по `comb` (max |Δ| 0.13), но исполнение

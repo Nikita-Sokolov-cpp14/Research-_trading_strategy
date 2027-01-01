@@ -24,7 +24,7 @@ pip install numpy pandas tqdm pyyaml scipy
 
 Рабочие 13 пар: `1000PEPEUSDT, ADAUSDT, BCHUSDT, BTCUSDT, DOGEUSDT, DOTUSDT,
 ETHUSDT, JUPUSDT, MNTUSDT, NEARUSDT, OPUSDT, XRPUSDT, ZROUSDT`.
-Актуальны до 2026-12-24 23:59 UTC.
+Актуальны до 2026-12-30 23:59 UTC (обновление 25–30.12.2026).
 
 Если внешний диск не смонтирован:
 
@@ -36,13 +36,13 @@ udisksctl mount -b /dev/nvme1n1p6
 
 ```bash
 # дозагрузка существующей пары (Bybit public daily archives, нужна сеть)
-python3 data/download_aggregate_1s.py BTCUSDT 22.12.2026 24.12.2026 --append
+python3 data/download_aggregate_1s.py BTCUSDT 25.12.2026 30.12.2026 --append
 
 # новая пара: временный симлинк в data/, скачать, удалить симлинк
 mkdir -p data/NEWUSDT
 ln -s /media/sokolovna/D/crypto_data/research_trading_strategy/data/NEWUSDT \
       data/NEWUSDT/aggregate_1s.csv
-python3 data/download_aggregate_1s.py NEWUSDT 01.09.2024 24.12.2026
+python3 data/download_aggregate_1s.py NEWUSDT 01.09.2024 30.12.2026
 rm data/NEWUSDT/aggregate_1s.csv
 ```
 

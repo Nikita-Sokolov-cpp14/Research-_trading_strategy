@@ -7,9 +7,7 @@
 - Рабочие 13 пар: `1000PEPEUSDT`, `ADAUSDT`, `BCHUSDT`, `BTCUSDT`, `DOGEUSDT`,
   `DOTUSDT`, `ETHUSDT`, `JUPUSDT`, `MNTUSDT`, `NEARUSDT`, `OPUSDT`, `XRPUSDT`,
   `ZROUSDT`.
-- Актуальность: данные обновлены до **2026-12-24 23:59 UTC** (для
-  continuation/medium-candle/RSI-исследований); исторические live-сводки в
-  `modeling/all_pairs_select` зафиксированы на данных до 2026-12-19.
+- Актуальность: данные обновлены до **2026-12-30 23:59 UTC** (continuation/medium-candle/RSI-исследования выполнены на данных до 2026-12-24, live-сверка новой версии — до 2026-12-30); исторические live-сводки в `modeling/all_pairs_select` зафиксированы на данных до 2026-12-19.
 - Формат: `.csv` может быть TSV (`\t`), `;` или `,`; загрузчик
   `pfd_optimizer.data_loader.load_aggregated_1s` определяет разделитель.
   Обязательные 9 колонок: `ts`, `open`, `high`, `low`, `close`, `buy_vol`,
